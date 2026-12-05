@@ -1,0 +1,4 @@
+class,cutoffs_to_stay_away_from,share_of_respondents_within_2_points
+minimal/mild,1,0.25324259873204213
+moderate,2,0.39764466414655425
+severe,1,0.29518998462552165
