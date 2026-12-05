@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Raw data (download from OSF, see README)
+PHQ_data.csv
+osf_summary.csv
+
+
+# Scratch and debug outputs
+_*.py
+pseudo_*
+*.log
+.DS_Store
+
+# Papers and files with personal details
+*.pdf
