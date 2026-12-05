@@ -1,0 +1,442 @@
+model,k,true,pred,respondents,row_share
+"CART (own, tuned)",1,0,0,1869.0,0.5434719395173015
+"CART (own, tuned)",1,0,1,1512.0,0.43966269264321023
+"CART (own, tuned)",1,0,2,58.0,0.016865367839488225
+"CART (own, tuned)",1,1,0,540.0,0.13084565059365155
+"CART (own, tuned)",1,1,1,2294.0,0.5558517082626605
+"CART (own, tuned)",1,1,2,1293.0,0.3133026411436879
+"CART (own, tuned)",1,2,0,18.0,0.006588579795021962
+"CART (own, tuned)",1,2,1,230.0,0.0841874084919473
+"CART (own, tuned)",1,2,2,2484.0,0.9092240117130308
+"CART (own, tuned)",2,0,0,2816.0,0.8188426868275661
+"CART (own, tuned)",2,0,1,617.0,0.1794126199476592
+"CART (own, tuned)",2,0,2,6.0,0.0017446932247746438
+"CART (own, tuned)",2,1,0,529.0,0.12818027622970682
+"CART (own, tuned)",2,1,1,2852.0,0.6910588805427671
+"CART (own, tuned)",2,1,2,746.0,0.18076084322752606
+"CART (own, tuned)",2,2,0,2.0,0.0007320644216691069
+"CART (own, tuned)",2,2,1,454.0,0.16617862371888725
+"CART (own, tuned)",2,2,2,2276.0,0.8330893118594437
+"CART (own, tuned)",3,0,0,2908.0,0.845594649607444
+"CART (own, tuned)",3,0,1,531.0,0.15440535039255598
+"CART (own, tuned)",3,0,2,0.0,0.0
+"CART (own, tuned)",3,1,0,414.0,0.1003149987884662
+"CART (own, tuned)",3,1,1,3255.0,0.7887085049672886
+"CART (own, tuned)",3,1,2,458.0,0.11097649624424522
+"CART (own, tuned)",3,2,0,0.0,0.0
+"CART (own, tuned)",3,2,1,429.0,0.15702781844802344
+"CART (own, tuned)",3,2,2,2303.0,0.8429721815519766
+"CART (own, tuned)",4,0,0,3111.0,0.9046234370456528
+"CART (own, tuned)",4,0,1,328.0,0.0953765629543472
+"CART (own, tuned)",4,0,2,0.0,0.0
+"CART (own, tuned)",4,1,0,417.0,0.10104191906954205
+"CART (own, tuned)",4,1,1,3242.0,0.7855585170826266
+"CART (own, tuned)",4,1,2,468.0,0.11339956384783136
+"CART (own, tuned)",4,2,0,0.0,0.0
+"CART (own, tuned)",4,2,1,309.0,0.11310395314787701
+"CART (own, tuned)",4,2,2,2423.0,0.886896046852123
+"CART (own, tuned)",5,0,0,3095.0,0.899970921779587
+"CART (own, tuned)",5,0,1,344.0,0.10002907822041292
+"CART (own, tuned)",5,0,2,0.0,0.0
+"CART (own, tuned)",5,1,0,352.0,0.08529197964623213
+"CART (own, tuned)",5,1,1,3389.0,0.8211776108553429
+"CART (own, tuned)",5,1,2,386.0,0.093530409498425
+"CART (own, tuned)",5,2,0,0.0,0.0
+"CART (own, tuned)",5,2,1,268.0,0.09809663250366032
+"CART (own, tuned)",5,2,2,2464.0,0.9019033674963397
+"CART (own, tuned)",6,0,0,2854.0,0.8298924105844723
+"CART (own, tuned)",6,0,1,585.0,0.17010758941552778
+"CART (own, tuned)",6,0,2,0.0,0.0
+"CART (own, tuned)",6,1,0,375.0,0.09086503513448026
+"CART (own, tuned)",6,1,1,3463.0,0.8391083111218803
+"CART (own, tuned)",6,1,2,289.0,0.07002665374363945
+"CART (own, tuned)",6,2,0,0.0,0.0
+"CART (own, tuned)",6,2,1,237.0,0.08674963396778916
+"CART (own, tuned)",6,2,2,2495.0,0.9132503660322109
+"CART (own, tuned)",7,0,0,2795.0,0.8127362605408549
+"CART (own, tuned)",7,0,1,644.0,0.1872637394591451
+"CART (own, tuned)",7,0,2,0.0,0.0
+"CART (own, tuned)",7,1,0,230.0,0.05573055488248122
+"CART (own, tuned)",7,1,1,3600.0,0.8723043372910104
+"CART (own, tuned)",7,1,2,297.0,0.07196510782650836
+"CART (own, tuned)",7,2,0,0.0,0.0
+"CART (own, tuned)",7,2,1,245.0,0.08967789165446559
+"CART (own, tuned)",7,2,2,2487.0,0.9103221083455344
+"CART (own, tuned)",8,0,0,2867.0,0.8336725792381506
+"CART (own, tuned)",8,0,1,572.0,0.16632742076184936
+"CART (own, tuned)",8,0,2,0.0,0.0
+"CART (own, tuned)",8,1,0,231.0,0.055972861642839836
+"CART (own, tuned)",8,1,1,3686.0,0.8931427186818512
+"CART (own, tuned)",8,1,2,210.0,0.05088441967530894
+"CART (own, tuned)",8,2,0,0.0,0.0
+"CART (own, tuned)",8,2,1,201.0,0.07357247437774524
+"CART (own, tuned)",8,2,2,2531.0,0.9264275256222547
+"CART (own, tuned)",9,0,0,2945.0,0.856353591160221
+"CART (own, tuned)",9,0,1,494.0,0.143646408839779
+"CART (own, tuned)",9,0,2,0.0,0.0
+"CART (own, tuned)",9,1,0,248.0,0.060092076568936274
+"CART (own, tuned)",9,1,1,3666.0,0.888296583474679
+"CART (own, tuned)",9,1,2,213.0,0.05161133995638478
+"CART (own, tuned)",9,2,0,0.0,0.0
+"CART (own, tuned)",9,2,1,199.0,0.07284040995607613
+"CART (own, tuned)",9,2,2,2533.0,0.9271595900439239
+"Faro rule (items 2,4,8, frozen)",3,0,0,2662.0,0.7740622273916836
+"Faro rule (items 2,4,8, frozen)",3,0,1,772.0,0.22448386158767084
+"Faro rule (items 2,4,8, frozen)",3,0,2,5.0,0.0014539110206455365
+"Faro rule (items 2,4,8, frozen)",3,1,0,474.0,0.11485340440998304
+"Faro rule (items 2,4,8, frozen)",3,1,1,3155.0,0.7644778289314272
+"Faro rule (items 2,4,8, frozen)",3,1,2,498.0,0.12066876665858978
+"Faro rule (items 2,4,8, frozen)",3,2,0,3.0,0.0010980966325036604
+"Faro rule (items 2,4,8, frozen)",3,2,1,327.0,0.11969253294289897
+"Faro rule (items 2,4,8, frozen)",3,2,2,2402.0,0.8792093704245973
+"Faro-style tree (own CART, depth 2, items 2,4,8)",3,0,0,2662.0,0.7740622273916836
+"Faro-style tree (own CART, depth 2, items 2,4,8)",3,0,1,770.0,0.22390229717941262
+"Faro-style tree (own CART, depth 2, items 2,4,8)",3,0,2,7.0,0.002035475428903751
+"Faro-style tree (own CART, depth 2, items 2,4,8)",3,1,0,474.0,0.11485340440998304
+"Faro-style tree (own CART, depth 2, items 2,4,8)",3,1,1,2643.0,0.6404167676278169
+"Faro-style tree (own CART, depth 2, items 2,4,8)",3,1,2,1010.0,0.24472982796220014
+"Faro-style tree (own CART, depth 2, items 2,4,8)",3,2,0,3.0,0.0010980966325036604
+"Faro-style tree (own CART, depth 2, items 2,4,8)",3,2,1,366.0,0.13396778916544655
+"Faro-style tree (own CART, depth 2, items 2,4,8)",3,2,2,2363.0,0.8649341142020498
+"Forest (own, tuned)",1,0,0,1408.0,0.40942134341378306
+"Forest (own, tuned)",1,0,1,1996.0,0.5804012794416982
+"Forest (own, tuned)",1,0,2,35.0,0.010177377144518756
+"Forest (own, tuned)",1,1,0,168.0,0.04070753574024715
+"Forest (own, tuned)",1,1,1,2736.0,0.6629512963411679
+"Forest (own, tuned)",1,1,2,1223.0,0.29634116791858495
+"Forest (own, tuned)",1,2,0,1.0,0.00036603221083455345
+"Forest (own, tuned)",1,2,1,325.0,0.11896046852122986
+"Forest (own, tuned)",1,2,2,2406.0,0.8806734992679356
+"Forest (own, tuned)",2,0,0,2816.0,0.8188426868275661
+"Forest (own, tuned)",2,0,1,617.0,0.1794126199476592
+"Forest (own, tuned)",2,0,2,6.0,0.0017446932247746438
+"Forest (own, tuned)",2,1,0,529.0,0.12818027622970682
+"Forest (own, tuned)",2,1,1,2852.0,0.6910588805427671
+"Forest (own, tuned)",2,1,2,746.0,0.18076084322752606
+"Forest (own, tuned)",2,2,0,2.0,0.0007320644216691069
+"Forest (own, tuned)",2,2,1,454.0,0.16617862371888725
+"Forest (own, tuned)",2,2,2,2276.0,0.8330893118594437
+"Forest (own, tuned)",3,0,0,2908.0,0.845594649607444
+"Forest (own, tuned)",3,0,1,531.0,0.15440535039255598
+"Forest (own, tuned)",3,0,2,0.0,0.0
+"Forest (own, tuned)",3,1,0,414.0,0.1003149987884662
+"Forest (own, tuned)",3,1,1,3255.0,0.7887085049672886
+"Forest (own, tuned)",3,1,2,458.0,0.11097649624424522
+"Forest (own, tuned)",3,2,0,0.0,0.0
+"Forest (own, tuned)",3,2,1,429.0,0.15702781844802344
+"Forest (own, tuned)",3,2,2,2303.0,0.8429721815519766
+"Forest (own, tuned)",4,0,0,3115.0,0.9057865658621692
+"Forest (own, tuned)",4,0,1,324.0,0.09421343413783076
+"Forest (own, tuned)",4,0,2,0.0,0.0
+"Forest (own, tuned)",4,1,0,440.0,0.10661497455779016
+"Forest (own, tuned)",4,1,1,3219.0,0.7799854615943785
+"Forest (own, tuned)",4,1,2,468.0,0.11339956384783136
+"Forest (own, tuned)",4,2,0,0.0,0.0
+"Forest (own, tuned)",4,2,1,309.0,0.11310395314787701
+"Forest (own, tuned)",4,2,2,2423.0,0.886896046852123
+"Forest (own, tuned)",5,0,0,3168.0,0.9211980226810119
+"Forest (own, tuned)",5,0,1,271.0,0.07880197731898808
+"Forest (own, tuned)",5,0,2,0.0,0.0
+"Forest (own, tuned)",5,1,0,341.0,0.08262660528228738
+"Forest (own, tuned)",5,1,1,3447.0,0.8352314029561425
+"Forest (own, tuned)",5,1,2,339.0,0.08214199176157015
+"Forest (own, tuned)",5,2,0,0.0,0.0
+"Forest (own, tuned)",5,2,1,246.0,0.09004392386530015
+"Forest (own, tuned)",5,2,2,2486.0,0.9099560761346999
+"Forest (own, tuned)",6,0,0,3206.0,0.932247746437918
+"Forest (own, tuned)",6,0,1,233.0,0.067752253562082
+"Forest (own, tuned)",6,0,2,0.0,0.0
+"Forest (own, tuned)",6,1,0,252.0,0.06106130361037073
+"Forest (own, tuned)",6,1,1,3557.0,0.86188514659559
+"Forest (own, tuned)",6,1,2,318.0,0.07705354979403925
+"Forest (own, tuned)",6,2,0,0.0,0.0
+"Forest (own, tuned)",6,2,1,258.0,0.09443631039531479
+"Forest (own, tuned)",6,2,2,2474.0,0.9055636896046853
+"Forest (own, tuned)",7,0,0,2797.0,0.8133178249491131
+"Forest (own, tuned)",7,0,1,642.0,0.18668217505088688
+"Forest (own, tuned)",7,0,2,0.0,0.0
+"Forest (own, tuned)",7,1,0,143.0,0.0346498667312818
+"Forest (own, tuned)",7,1,1,3754.0,0.909619578386237
+"Forest (own, tuned)",7,1,2,230.0,0.05573055488248122
+"Forest (own, tuned)",7,2,0,0.0,0.0
+"Forest (own, tuned)",7,2,1,201.0,0.07357247437774524
+"Forest (own, tuned)",7,2,2,2531.0,0.9264275256222547
+"Forest (own, tuned)",8,0,0,2972.0,0.8642047106717069
+"Forest (own, tuned)",8,0,1,467.0,0.1357952893282931
+"Forest (own, tuned)",8,0,2,0.0,0.0
+"Forest (own, tuned)",8,1,0,215.0,0.05209595347710201
+"Forest (own, tuned)",8,1,1,3823.0,0.9263387448509813
+"Forest (own, tuned)",8,1,2,89.0,0.021565301671916646
+"Forest (own, tuned)",8,2,0,0.0,0.0
+"Forest (own, tuned)",8,2,1,156.0,0.05710102489019034
+"Forest (own, tuned)",8,2,2,2576.0,0.9428989751098097
+"Forest (own, tuned)",9,0,0,2963.0,0.8615876708345449
+"Forest (own, tuned)",9,0,1,476.0,0.13841232916545507
+"Forest (own, tuned)",9,0,2,0.0,0.0
+"Forest (own, tuned)",9,1,0,49.0,0.011873031257572086
+"Forest (own, tuned)",9,1,1,4022.0,0.9745577901623456
+"Forest (own, tuned)",9,1,2,56.0,0.013569178580082384
+"Forest (own, tuned)",9,2,0,0.0,0.0
+"Forest (own, tuned)",9,2,1,127.0,0.04648609077598829
+"Forest (own, tuned)",9,2,2,2605.0,0.9535139092240117
+Logistic regression,1,0,0,1869.0,0.5434719395173015
+Logistic regression,1,0,1,1512.0,0.43966269264321023
+Logistic regression,1,0,2,58.0,0.016865367839488225
+Logistic regression,1,1,0,540.0,0.13084565059365155
+Logistic regression,1,1,1,2294.0,0.5558517082626605
+Logistic regression,1,1,2,1293.0,0.3133026411436879
+Logistic regression,1,2,0,18.0,0.006588579795021962
+Logistic regression,1,2,1,230.0,0.0841874084919473
+Logistic regression,1,2,2,2484.0,0.9092240117130308
+Logistic regression,2,0,0,2816.0,0.8188426868275661
+Logistic regression,2,0,1,617.0,0.1794126199476592
+Logistic regression,2,0,2,6.0,0.0017446932247746438
+Logistic regression,2,1,0,529.0,0.12818027622970682
+Logistic regression,2,1,1,2852.0,0.6910588805427671
+Logistic regression,2,1,2,746.0,0.18076084322752606
+Logistic regression,2,2,0,2.0,0.0007320644216691069
+Logistic regression,2,2,1,454.0,0.16617862371888725
+Logistic regression,2,2,2,2276.0,0.8330893118594437
+Logistic regression,3,0,0,3102.0,0.9020063972084909
+Logistic regression,3,0,1,336.0,0.09770282058738006
+Logistic regression,3,0,2,1.0,0.0002907822041291073
+Logistic regression,3,1,0,567.0,0.13738793312333414
+Logistic regression,3,1,1,2997.0,0.7261933607947662
+Logistic regression,3,1,2,563.0,0.13641870608189968
+Logistic regression,3,2,0,1.0,0.00036603221083455345
+Logistic regression,3,2,1,355.0,0.12994143484626647
+Logistic regression,3,2,2,2376.0,0.8696925329428989
+Logistic regression,4,0,0,3097.0,0.9005524861878453
+Logistic regression,4,0,1,342.0,0.09944751381215469
+Logistic regression,4,0,2,0.0,0.0
+Logistic regression,4,1,0,393.0,0.09522655682093531
+Logistic regression,4,1,1,3288.0,0.7967046280591229
+Logistic regression,4,1,2,446.0,0.10806881511994185
+Logistic regression,4,2,0,0.0,0.0
+Logistic regression,4,2,1,318.0,0.116398243045388
+Logistic regression,4,2,2,2414.0,0.883601756954612
+Logistic regression,5,0,0,3209.0,0.9331200930503053
+Logistic regression,5,0,1,230.0,0.06687990694969467
+Logistic regression,5,0,2,0.0,0.0
+Logistic regression,5,1,0,351.0,0.08504967288587352
+Logistic regression,5,1,1,3446.0,0.8349890961957839
+Logistic regression,5,1,2,330.0,0.07996123091834262
+Logistic regression,5,2,0,0.0,0.0
+Logistic regression,5,2,1,239.0,0.08748169838945827
+Logistic regression,5,2,2,2493.0,0.9125183016105417
+Logistic regression,6,0,0,3248.0,0.9444605990113405
+Logistic regression,6,0,1,191.0,0.0555394009886595
+Logistic regression,6,0,2,0.0,0.0
+Logistic regression,6,1,0,249.0,0.06033438332929489
+Logistic regression,6,1,1,3548.0,0.8597043857523625
+Logistic regression,6,1,2,330.0,0.07996123091834262
+Logistic regression,6,2,0,0.0,0.0
+Logistic regression,6,2,1,204.0,0.0746705710102489
+Logistic regression,6,2,2,2528.0,0.9253294289897511
+Logistic regression,7,0,0,2994.0,0.8706019191625473
+Logistic regression,7,0,1,445.0,0.12939808083745274
+Logistic regression,7,0,2,0.0,0.0
+Logistic regression,7,1,0,238.0,0.057669008965350134
+Logistic regression,7,1,1,3732.0,0.9042888296583474
+Logistic regression,7,1,2,157.0,0.0380421613763024
+Logistic regression,7,2,0,0.0,0.0
+Logistic regression,7,2,1,125.0,0.04575402635431918
+Logistic regression,7,2,2,2607.0,0.9542459736456809
+Logistic regression,8,0,0,3357.0,0.9761558592614132
+Logistic regression,8,0,1,82.0,0.0238441407385868
+Logistic regression,8,0,2,0.0,0.0
+Logistic regression,8,1,0,112.0,0.02713835716016477
+Logistic regression,8,1,1,3905.0,0.9462078992003877
+Logistic regression,8,1,2,110.0,0.02665374363944754
+Logistic regression,8,2,0,0.0,0.0
+Logistic regression,8,2,1,64.0,0.02342606149341142
+Logistic regression,8,2,2,2668.0,0.9765739385065886
+Logistic regression,9,0,0,3439.0,1.0
+Logistic regression,9,0,1,0.0,0.0
+Logistic regression,9,0,2,0.0,0.0
+Logistic regression,9,1,0,0.0,0.0
+Logistic regression,9,1,1,4127.0,1.0
+Logistic regression,9,1,2,0.0,0.0
+Logistic regression,9,2,0,0.0,0.0
+Logistic regression,9,2,1,0.0,0.0
+Logistic regression,9,2,2,2732.0,1.0
+Lookup (CV),1,0,0,1869.0,0.5434719395173015
+Lookup (CV),1,0,1,1512.0,0.43966269264321023
+Lookup (CV),1,0,2,58.0,0.016865367839488225
+Lookup (CV),1,1,0,540.0,0.13084565059365155
+Lookup (CV),1,1,1,2294.0,0.5558517082626605
+Lookup (CV),1,1,2,1293.0,0.3133026411436879
+Lookup (CV),1,2,0,18.0,0.006588579795021962
+Lookup (CV),1,2,1,230.0,0.0841874084919473
+Lookup (CV),1,2,2,2484.0,0.9092240117130308
+Lookup (CV),2,0,0,2816.0,0.8188426868275661
+Lookup (CV),2,0,1,617.0,0.1794126199476592
+Lookup (CV),2,0,2,6.0,0.0017446932247746438
+Lookup (CV),2,1,0,529.0,0.12818027622970682
+Lookup (CV),2,1,1,2852.0,0.6910588805427671
+Lookup (CV),2,1,2,746.0,0.18076084322752606
+Lookup (CV),2,2,0,2.0,0.0007320644216691069
+Lookup (CV),2,2,1,454.0,0.16617862371888725
+Lookup (CV),2,2,2,2276.0,0.8330893118594437
+Lookup (CV),3,0,0,2908.0,0.845594649607444
+Lookup (CV),3,0,1,531.0,0.15440535039255598
+Lookup (CV),3,0,2,0.0,0.0
+Lookup (CV),3,1,0,414.0,0.1003149987884662
+Lookup (CV),3,1,1,3255.0,0.7887085049672886
+Lookup (CV),3,1,2,458.0,0.11097649624424522
+Lookup (CV),3,2,0,0.0,0.0
+Lookup (CV),3,2,1,429.0,0.15702781844802344
+Lookup (CV),3,2,2,2303.0,0.8429721815519766
+Lookup (CV),4,0,0,3111.0,0.9046234370456528
+Lookup (CV),4,0,1,328.0,0.0953765629543472
+Lookup (CV),4,0,2,0.0,0.0
+Lookup (CV),4,1,0,417.0,0.10104191906954205
+Lookup (CV),4,1,1,3242.0,0.7855585170826266
+Lookup (CV),4,1,2,468.0,0.11339956384783136
+Lookup (CV),4,2,0,0.0,0.0
+Lookup (CV),4,2,1,309.0,0.11310395314787701
+Lookup (CV),4,2,2,2423.0,0.886896046852123
+Lookup (CV),5,0,0,2772.0,0.8060482698458854
+Lookup (CV),5,0,1,667.0,0.19395173015411457
+Lookup (CV),5,0,2,0.0,0.0
+Lookup (CV),5,1,0,282.0,0.06833050642112914
+Lookup (CV),5,1,1,3473.0,0.8415313787254665
+Lookup (CV),5,1,2,372.0,0.09013811485340441
+Lookup (CV),5,2,0,0.0,0.0
+Lookup (CV),5,2,1,248.0,0.09077598828696926
+Lookup (CV),5,2,2,2484.0,0.9092240117130308
+Lookup (CV),6,0,0,2841.0,0.8261122419307938
+Lookup (CV),6,0,1,598.0,0.17388775806920617
+Lookup (CV),6,0,2,0.0,0.0
+Lookup (CV),6,1,0,361.0,0.08747274048945966
+Lookup (CV),6,1,1,3488.0,0.8451659801308457
+Lookup (CV),6,1,2,278.0,0.06736127937969469
+Lookup (CV),6,2,0,0.0,0.0
+Lookup (CV),6,2,1,243.0,0.08894582723279648
+Lookup (CV),6,2,2,2489.0,0.9110541727672035
+Lookup (CV),7,0,0,2641.0,0.7679558011049724
+Lookup (CV),7,0,1,798.0,0.23204419889502761
+Lookup (CV),7,0,2,0.0,0.0
+Lookup (CV),7,1,0,196.0,0.047492125030288344
+Lookup (CV),7,1,1,3699.0,0.8962927065665132
+Lookup (CV),7,1,2,232.0,0.05621516840319845
+Lookup (CV),7,2,0,0.0,0.0
+Lookup (CV),7,2,1,279.0,0.1021229868228404
+Lookup (CV),7,2,2,2453.0,0.8978770131771596
+Lookup (CV),8,0,0,2418.0,0.7031113695841814
+Lookup (CV),8,0,1,1021.0,0.29688863041581853
+Lookup (CV),8,0,2,0.0,0.0
+Lookup (CV),8,1,0,189.0,0.045795977707778046
+Lookup (CV),8,1,1,3714.0,0.8999273079718925
+Lookup (CV),8,1,2,224.0,0.05427671432032954
+Lookup (CV),8,2,0,0.0,0.0
+Lookup (CV),8,2,1,459.0,0.16800878477306003
+Lookup (CV),8,2,2,2273.0,0.83199121522694
+Lookup (CV),9,0,0,0.0,0.0
+Lookup (CV),9,0,1,3439.0,1.0
+Lookup (CV),9,0,2,0.0,0.0
+Lookup (CV),9,1,0,0.0,0.0
+Lookup (CV),9,1,1,4127.0,1.0
+Lookup (CV),9,1,2,0.0,0.0
+Lookup (CV),9,2,0,0.0,0.0
+Lookup (CV),9,2,1,2732.0,1.0
+Lookup (CV),9,2,2,0.0,0.0
+Majority,0,0,0,0.0,0.0
+Majority,0,0,1,3439.0,1.0
+Majority,0,0,2,0.0,0.0
+Majority,0,1,0,0.0,0.0
+Majority,0,1,1,4127.0,1.0
+Majority,0,1,2,0.0,0.0
+Majority,0,2,0,0.0,0.0
+Majority,0,2,1,2732.0,1.0
+Majority,0,2,2,0.0,0.0
+"PHQ-2 (items 1,2, tuned cutoffs)",2,0,0,3154.0,0.9171270718232044
+"PHQ-2 (items 1,2, tuned cutoffs)",2,0,1,279.0,0.08112823495202094
+"PHQ-2 (items 1,2, tuned cutoffs)",2,0,2,6.0,0.0017446932247746438
+"PHQ-2 (items 1,2, tuned cutoffs)",2,1,0,1267.0,0.30700266537436394
+"PHQ-2 (items 1,2, tuned cutoffs)",2,1,1,2206.0,0.5345287133511025
+"PHQ-2 (items 1,2, tuned cutoffs)",2,1,2,654.0,0.15846862127453357
+"PHQ-2 (items 1,2, tuned cutoffs)",2,2,0,12.0,0.004392386530014641
+"PHQ-2 (items 1,2, tuned cutoffs)",2,2,1,577.0,0.21120058565153735
+"PHQ-2 (items 1,2, tuned cutoffs)",2,2,2,2143.0,0.7844070278184481
+Scaled partial sum,1,0,0,1408.0,0.40942134341378306
+Scaled partial sum,1,0,1,1996.0,0.5804012794416982
+Scaled partial sum,1,0,2,35.0,0.010177377144518756
+Scaled partial sum,1,1,0,168.0,0.04070753574024715
+Scaled partial sum,1,1,1,2736.0,0.6629512963411679
+Scaled partial sum,1,1,2,1223.0,0.29634116791858495
+Scaled partial sum,1,2,0,1.0,0.00036603221083455345
+Scaled partial sum,1,2,1,325.0,0.11896046852122986
+Scaled partial sum,1,2,2,2406.0,0.8806734992679356
+Scaled partial sum,2,0,0,2816.0,0.8188426868275661
+Scaled partial sum,2,0,1,617.0,0.1794126199476592
+Scaled partial sum,2,0,2,6.0,0.0017446932247746438
+Scaled partial sum,2,1,0,529.0,0.12818027622970682
+Scaled partial sum,2,1,1,2852.0,0.6910588805427671
+Scaled partial sum,2,1,2,746.0,0.18076084322752606
+Scaled partial sum,2,2,0,2.0,0.0007320644216691069
+Scaled partial sum,2,2,1,454.0,0.16617862371888725
+Scaled partial sum,2,2,2,2276.0,0.8330893118594437
+Scaled partial sum,3,0,0,2844.0,0.8269845885431811
+Scaled partial sum,3,0,1,595.0,0.17301541145681884
+Scaled partial sum,3,0,2,0.0,0.0
+Scaled partial sum,3,1,0,350.0,0.0848073661255149
+Scaled partial sum,3,1,1,3319.0,0.8042161376302399
+Scaled partial sum,3,1,2,458.0,0.11097649624424522
+Scaled partial sum,3,2,0,0.0,0.0
+Scaled partial sum,3,2,1,429.0,0.15702781844802344
+Scaled partial sum,3,2,2,2303.0,0.8429721815519766
+Scaled partial sum,4,0,0,3097.0,0.9005524861878453
+Scaled partial sum,4,0,1,342.0,0.09944751381215469
+Scaled partial sum,4,0,2,0.0,0.0
+Scaled partial sum,4,1,0,393.0,0.09522655682093531
+Scaled partial sum,4,1,1,3288.0,0.7967046280591229
+Scaled partial sum,4,1,2,446.0,0.10806881511994185
+Scaled partial sum,4,2,0,0.0,0.0
+Scaled partial sum,4,2,1,318.0,0.116398243045388
+Scaled partial sum,4,2,2,2414.0,0.883601756954612
+Scaled partial sum,5,0,0,3227.0,0.9383541727246293
+Scaled partial sum,5,0,1,212.0,0.06164582727537075
+Scaled partial sum,5,0,2,0.0,0.0
+Scaled partial sum,5,1,0,354.0,0.08577659316694936
+Scaled partial sum,5,1,1,3561.0,0.8628543736370244
+Scaled partial sum,5,1,2,212.0,0.05136903319602617
+Scaled partial sum,5,2,0,0.0,0.0
+Scaled partial sum,5,2,1,307.0,0.1123718887262079
+Scaled partial sum,5,2,2,2425.0,0.887628111273792
+Scaled partial sum,6,0,0,3248.0,0.9444605990113405
+Scaled partial sum,6,0,1,191.0,0.0555394009886595
+Scaled partial sum,6,0,2,0.0,0.0
+Scaled partial sum,6,1,0,249.0,0.06033438332929489
+Scaled partial sum,6,1,1,3542.0,0.8582505451902108
+Scaled partial sum,6,1,2,336.0,0.0814150714804943
+Scaled partial sum,6,2,0,0.0,0.0
+Scaled partial sum,6,2,1,193.0,0.07064421669106881
+Scaled partial sum,6,2,2,2539.0,0.9293557833089312
+Scaled partial sum,7,0,0,3172.0,0.9223611514975284
+Scaled partial sum,7,0,1,267.0,0.07763884850247164
+Scaled partial sum,7,0,2,0.0,0.0
+Scaled partial sum,7,1,0,113.0,0.027380663920523383
+Scaled partial sum,7,1,1,3772.0,0.9139811000726921
+Scaled partial sum,7,1,2,242.0,0.05863823600678459
+Scaled partial sum,7,2,0,0.0,0.0
+Scaled partial sum,7,2,1,142.0,0.05197657393850659
+Scaled partial sum,7,2,2,2590.0,0.9480234260614934
+Scaled partial sum,8,0,0,3430.0,0.997382960162838
+Scaled partial sum,8,0,1,9.0,0.002617039837161966
+Scaled partial sum,8,0,2,0.0,0.0
+Scaled partial sum,8,1,0,360.0,0.08723043372910104
+Scaled partial sum,8,1,1,3654.0,0.8853889023503756
+Scaled partial sum,8,1,2,113.0,0.027380663920523383
+Scaled partial sum,8,2,0,0.0,0.0
+Scaled partial sum,8,2,1,0.0,0.0
+Scaled partial sum,8,2,2,2732.0,1.0
+Scaled partial sum,9,0,0,3439.0,1.0
+Scaled partial sum,9,0,1,0.0,0.0
+Scaled partial sum,9,0,2,0.0,0.0
+Scaled partial sum,9,1,0,0.0,0.0
+Scaled partial sum,9,1,1,4127.0,1.0
+Scaled partial sum,9,1,2,0.0,0.0
+Scaled partial sum,9,2,0,0.0,0.0
+Scaled partial sum,9,2,1,0.0,0.0
+Scaled partial sum,9,2,2,2732.0,1.0

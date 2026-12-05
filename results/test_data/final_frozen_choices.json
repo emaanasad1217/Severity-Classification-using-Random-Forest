@@ -1,0 +1,614 @@
+{
+ "1": {
+  "sum": {
+   "items": [
+    1
+   ],
+   "params": {},
+   "cv_macro_f1": 0.6577639776523148,
+   "cutoffs": [
+    0,
+    2
+   ]
+  },
+  "lr": {
+   "items": [
+    5
+   ],
+   "params": {},
+   "cv_macro_f1": 0.6574687510041245
+  },
+  "lookup": {
+   "items": [
+    5
+   ],
+   "params": {},
+   "cv_macro_f1": 0.6574687510041245
+  },
+  "cart": {
+   "items": [
+    5
+   ],
+   "params": {
+    "depth": 6,
+    "leaf": 1
+   },
+   "cv_macro_f1": 0.6574687510041245
+  },
+  "forest": {
+   "items": [
+    1
+   ],
+   "params": {
+    "depth": null,
+    "leaf": 5,
+    "mf": "sqrt"
+   },
+   "cv_macro_f1": 0.6390523324266124
+  }
+ },
+ "2": {
+  "sum": {
+   "items": [
+    3,
+    5
+   ],
+   "params": {},
+   "cv_macro_f1": 0.7747962979831811,
+   "cutoffs": [
+    2,
+    5
+   ]
+  },
+  "lr": {
+   "items": [
+    3,
+    5
+   ],
+   "params": {},
+   "cv_macro_f1": 0.7747962979831811
+  },
+  "lookup": {
+   "items": [
+    3,
+    5
+   ],
+   "params": {},
+   "cv_macro_f1": 0.7747962979831811
+  },
+  "cart": {
+   "items": [
+    3,
+    5
+   ],
+   "params": {
+    "depth": 6,
+    "leaf": 1
+   },
+   "cv_macro_f1": 0.7747962979831811
+  },
+  "forest": {
+   "items": [
+    3,
+    5
+   ],
+   "params": {
+    "depth": null,
+    "leaf": 5,
+    "mf": "sqrt"
+   },
+   "cv_macro_f1": 0.7747962979831811
+  }
+ },
+ "3": {
+  "sum": {
+   "items": [
+    1,
+    3,
+    6
+   ],
+   "params": {},
+   "cv_macro_f1": 0.8215750918336671,
+   "cutoffs": [
+    3,
+    7
+   ]
+  },
+  "lr": {
+   "items": [
+    1,
+    4,
+    6
+   ],
+   "params": {},
+   "cv_macro_f1": 0.8232260720561232
+  },
+  "lookup": {
+   "items": [
+    1,
+    3,
+    6
+   ],
+   "params": {},
+   "cv_macro_f1": 0.8226415698890234
+  },
+  "cart": {
+   "items": [
+    1,
+    3,
+    6
+   ],
+   "params": {
+    "depth": null,
+    "leaf": 1
+   },
+   "cv_macro_f1": 0.8226415698890234
+  },
+  "forest": {
+   "items": [
+    1,
+    3,
+    6
+   ],
+   "params": {
+    "depth": null,
+    "leaf": 5,
+    "mf": "sqrt"
+   },
+   "cv_macro_f1": 0.8225410109067269
+  }
+ },
+ "4": {
+  "sum": {
+   "items": [
+    0,
+    2,
+    5,
+    6
+   ],
+   "params": {},
+   "cv_macro_f1": 0.8525879942337945,
+   "cutoffs": [
+    4,
+    9
+   ]
+  },
+  "lr": {
+   "items": [
+    0,
+    2,
+    5,
+    6
+   ],
+   "params": {},
+   "cv_macro_f1": 0.8526482227954397
+  },
+  "lookup": {
+   "items": [
+    0,
+    2,
+    5,
+    6
+   ],
+   "params": {},
+   "cv_macro_f1": 0.8505135869962044
+  },
+  "cart": {
+   "items": [
+    0,
+    2,
+    5,
+    6
+   ],
+   "params": {
+    "depth": null,
+    "leaf": 5
+   },
+   "cv_macro_f1": 0.8505826914466619
+  },
+  "forest": {
+   "items": [
+    0,
+    2,
+    5,
+    6
+   ],
+   "params": {
+    "depth": null,
+    "leaf": 5,
+    "mf": "sqrt"
+   },
+   "cv_macro_f1": 0.8487605917414158
+  }
+ },
+ "5": {
+  "sum": {
+   "items": [
+    0,
+    2,
+    4,
+    5,
+    7
+   ],
+   "params": {},
+   "cv_macro_f1": 0.8813967118531666,
+   "cutoffs": [
+    5,
+    11
+   ]
+  },
+  "lr": {
+   "items": [
+    0,
+    2,
+    4,
+    5,
+    7
+   ],
+   "params": {},
+   "cv_macro_f1": 0.8869436780986013
+  },
+  "lookup": {
+   "items": [
+    1,
+    3,
+    4,
+    6,
+    8
+   ],
+   "params": {},
+   "cv_macro_f1": 0.8761093545363036
+  },
+  "cart": {
+   "items": [
+    0,
+    3,
+    4,
+    5,
+    7
+   ],
+   "params": {
+    "depth": null,
+    "leaf": 25
+   },
+   "cv_macro_f1": 0.8686617897263127
+  },
+  "forest": {
+   "items": [
+    0,
+    2,
+    4,
+    5,
+    7
+   ],
+   "params": {
+    "depth": null,
+    "leaf": 5,
+    "mf": "sqrt"
+   },
+   "cv_macro_f1": 0.8784206466885918
+  }
+ },
+ "6": {
+  "sum": {
+   "items": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    7
+   ],
+   "params": {},
+   "cv_macro_f1": 0.9074362633751073,
+   "cutoffs": [
+    6,
+    13
+   ]
+  },
+  "lr": {
+   "items": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    7
+   ],
+   "params": {},
+   "cv_macro_f1": 0.9072792041145911
+  },
+  "lookup": {
+   "items": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    8
+   ],
+   "params": {},
+   "cv_macro_f1": 0.8849779862537831
+  },
+  "cart": {
+   "items": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    8
+   ],
+   "params": {
+    "depth": null,
+    "leaf": 1
+   },
+   "cv_macro_f1": 0.8852520797639437
+  },
+  "forest": {
+   "items": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    7
+   ],
+   "params": {
+    "depth": null,
+    "leaf": 5,
+    "mf": "sqrt"
+   },
+   "cv_macro_f1": 0.8969758354649593
+  }
+ },
+ "7": {
+  "sum": {
+   "items": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+   ],
+   "params": {},
+   "cv_macro_f1": 0.9275263221457317,
+   "cutoffs": [
+    7,
+    15
+   ]
+  },
+  "lr": {
+   "items": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "params": {},
+   "cv_macro_f1": 0.9327441365461363
+  },
+  "lookup": {
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+   ],
+   "params": {},
+   "cv_macro_f1": 0.8794806289537044
+  },
+  "cart": {
+   "items": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+   ],
+   "params": {
+    "depth": null,
+    "leaf": 5
+   },
+   "cv_macro_f1": 0.8928262747369047
+  },
+  "forest": {
+   "items": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+   ],
+   "params": {
+    "depth": null,
+    "leaf": 25,
+    "mf": "sqrt"
+   },
+   "cv_macro_f1": 0.907958162212457
+  }
+ },
+ "8": {
+  "sum": {
+   "items": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "params": {},
+   "cv_macro_f1": 0.9577207087416487,
+   "cutoffs": [
+    8,
+    16
+   ]
+  },
+  "lr": {
+   "items": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "params": {},
+   "cv_macro_f1": 0.961370249243198
+  },
+  "lookup": {
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8
+   ],
+   "params": {},
+   "cv_macro_f1": 0.8232191251656307
+  },
+  "cart": {
+   "items": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "params": {
+    "depth": null,
+    "leaf": 1
+   },
+   "cv_macro_f1": 0.8922793502245598
+  },
+  "forest": {
+   "items": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "params": {
+    "depth": null,
+    "leaf": 25,
+    "mf": "sqrt"
+   },
+   "cv_macro_f1": 0.9246447729628616
+  }
+ },
+ "9": {
+  "sum": {
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "params": {},
+   "cv_macro_f1": 1.0,
+   "cutoffs": [
+    9,
+    19
+   ]
+  },
+  "lr": {
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "params": {},
+   "cv_macro_f1": 1.0
+  },
+  "lookup": {
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "params": {},
+   "cv_macro_f1": 0.19073865441834936
+  },
+  "cart": {
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "params": {
+    "depth": null,
+    "leaf": 1
+   },
+   "cv_macro_f1": 0.903913771374803
+  },
+  "forest": {
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "params": {
+    "depth": null,
+    "leaf": 5,
+    "mf": "sqrt"
+   },
+   "cv_macro_f1": 0.9456285557158658
+  }
+ }
+}
