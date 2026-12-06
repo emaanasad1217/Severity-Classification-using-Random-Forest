@@ -1,0 +1,23 @@
+{
+  "k": [
+    3,
+    9
+  ],
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "mode": "same",
+  "depths": [
+    2,
+    3,
+    4
+  ],
+  "repeats": 10,
+  "tree_leaf": 1,
+  "nested_dir": "nested_medium",
+  "seed": 42
+}

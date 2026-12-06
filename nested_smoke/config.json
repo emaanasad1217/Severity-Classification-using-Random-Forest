@@ -1,0 +1,1 @@
+{"boot": 200, "cart_grid": {"depth": [3, null], "leaf": [25]}, "forest_B_final": 30, "forest_B_tune": 20, "forest_grid": {"leaf": [25], "mf": ["sqrt"]}, "inner_folds": 3, "n_cart": 2, "n_forest": 1, "preset": "smoke", "seed": 42}

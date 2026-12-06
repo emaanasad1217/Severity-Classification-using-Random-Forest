@@ -1,0 +1,241 @@
+mode,k,A,B,metric,diff,lo,hi,se,ci_excludes_0
+own,1,"Forest (own, tuned)",Scaled partial sum,macro_f1,-0.0041,-0.017,0.0113,0.0082,False
+own,1,"Forest (own, tuned)",Scaled partial sum,f1_mod,-0.0494,-0.062,-0.0362,0.0073,True
+own,1,"Forest (own, tuned)",Scaled partial sum,qwk,0.0059,-0.0077,0.0225,0.008,False
+own,1,"Forest (own, tuned)","CART (own, tuned)",macro_f1,0.0,0.0,0.0,0.0,False
+own,1,"Forest (own, tuned)","CART (own, tuned)",f1_mod,0.0,0.0,0.0,0.0,False
+own,1,"Forest (own, tuned)","CART (own, tuned)",qwk,0.0,0.0,0.0,0.0,False
+own,1,"CART (own, tuned)",Scaled partial sum,macro_f1,-0.0041,-0.017,0.0113,0.0082,False
+own,1,"CART (own, tuned)",Scaled partial sum,f1_mod,-0.0494,-0.062,-0.0362,0.0073,True
+own,1,"CART (own, tuned)",Scaled partial sum,qwk,0.0059,-0.0077,0.0225,0.008,False
+own,1,Logistic regression,Scaled partial sum,macro_f1,0.009,-0.0062,0.0264,0.0087,False
+own,1,Logistic regression,Scaled partial sum,f1_mod,-0.0202,-0.0325,-0.0072,0.007,True
+own,1,Logistic regression,Scaled partial sum,qwk,0.0127,-0.0023,0.0296,0.0086,False
+own,2,"Forest (own, tuned)",Scaled partial sum,macro_f1,0.0,0.0,0.0,0.0,False
+own,2,"Forest (own, tuned)",Scaled partial sum,f1_mod,0.0,0.0,0.0,0.0,False
+own,2,"Forest (own, tuned)",Scaled partial sum,qwk,0.0,0.0,0.0,0.0,False
+own,2,"Forest (own, tuned)","CART (own, tuned)",macro_f1,0.0,0.0,0.0,0.0,False
+own,2,"Forest (own, tuned)","CART (own, tuned)",f1_mod,0.0,0.0,0.0,0.0,False
+own,2,"Forest (own, tuned)","CART (own, tuned)",qwk,0.0,0.0,0.0,0.0,False
+own,2,"CART (own, tuned)",Scaled partial sum,macro_f1,0.0,0.0,0.0,0.0,False
+own,2,"CART (own, tuned)",Scaled partial sum,f1_mod,0.0,0.0,0.0,0.0,False
+own,2,"CART (own, tuned)",Scaled partial sum,qwk,0.0,0.0,0.0,0.0,False
+own,2,Logistic regression,Scaled partial sum,macro_f1,0.0,0.0,0.0,0.0,False
+own,2,Logistic regression,Scaled partial sum,f1_mod,0.0,0.0,0.0,0.0,False
+own,2,Logistic regression,Scaled partial sum,qwk,0.0,0.0,0.0,0.0,False
+own,3,"Forest (own, tuned)",Scaled partial sum,macro_f1,-0.0034,-0.008,0.0017,0.0026,False
+own,3,"Forest (own, tuned)",Scaled partial sum,f1_mod,-0.0107,-0.0175,-0.0046,0.0033,True
+own,3,"Forest (own, tuned)",Scaled partial sum,qwk,0.0002,-0.0042,0.0046,0.0022,False
+own,3,"Forest (own, tuned)","CART (own, tuned)",macro_f1,-0.0003,-0.001,0.0003,0.0003,False
+own,3,"Forest (own, tuned)","CART (own, tuned)",f1_mod,-0.0008,-0.0019,0.0001,0.0005,False
+own,3,"Forest (own, tuned)","CART (own, tuned)",qwk,-0.0001,-0.0006,0.0004,0.0003,False
+own,3,"CART (own, tuned)",Scaled partial sum,macro_f1,-0.003,-0.008,0.0021,0.0026,False
+own,3,"CART (own, tuned)",Scaled partial sum,f1_mod,-0.0099,-0.0163,-0.0039,0.0033,True
+own,3,"CART (own, tuned)",Scaled partial sum,qwk,0.0003,-0.0039,0.0047,0.0023,False
+own,3,Logistic regression,Scaled partial sum,macro_f1,-0.0027,-0.0114,0.0049,0.0041,False
+own,3,Logistic regression,Scaled partial sum,f1_mod,-0.0119,-0.0226,-0.003,0.005,True
+own,3,Logistic regression,Scaled partial sum,qwk,0.0009,-0.006,0.0078,0.0037,False
+own,4,"Forest (own, tuned)",Scaled partial sum,macro_f1,0.0015,-0.0141,0.0239,0.0111,False
+own,4,"Forest (own, tuned)",Scaled partial sum,f1_mod,0.0002,-0.0172,0.0276,0.0124,False
+own,4,"Forest (own, tuned)",Scaled partial sum,qwk,0.0032,-0.0126,0.0295,0.0114,False
+own,4,"Forest (own, tuned)","CART (own, tuned)",macro_f1,-0.0003,-0.0038,0.0026,0.0017,False
+own,4,"Forest (own, tuned)","CART (own, tuned)",f1_mod,0.0003,-0.0045,0.0041,0.0022,False
+own,4,"Forest (own, tuned)","CART (own, tuned)",qwk,-0.0004,-0.0033,0.002,0.0014,False
+own,4,"CART (own, tuned)",Scaled partial sum,macro_f1,0.0019,-0.0143,0.0249,0.0111,False
+own,4,"CART (own, tuned)",Scaled partial sum,f1_mod,-0.0002,-0.0187,0.0285,0.0124,False
+own,4,"CART (own, tuned)",Scaled partial sum,qwk,0.0036,-0.0126,0.0289,0.0115,False
+own,4,Logistic regression,Scaled partial sum,macro_f1,0.0067,-0.0085,0.0296,0.0115,False
+own,4,Logistic regression,Scaled partial sum,f1_mod,0.0023,-0.0153,0.0312,0.0131,False
+own,4,Logistic regression,Scaled partial sum,qwk,0.0093,-0.0055,0.0347,0.0116,False
+own,5,"Forest (own, tuned)",Scaled partial sum,macro_f1,-0.0126,-0.0216,-0.0032,0.0045,True
+own,5,"Forest (own, tuned)",Scaled partial sum,f1_mod,-0.0159,-0.0257,-0.0048,0.0053,True
+own,5,"Forest (own, tuned)",Scaled partial sum,qwk,-0.0114,-0.0193,-0.0036,0.004,True
+own,5,"Forest (own, tuned)","CART (own, tuned)",macro_f1,0.0062,0.0032,0.0092,0.0016,True
+own,5,"Forest (own, tuned)","CART (own, tuned)",f1_mod,0.0079,0.0044,0.0111,0.0017,True
+own,5,"Forest (own, tuned)","CART (own, tuned)",qwk,0.0054,0.0025,0.0083,0.0015,True
+own,5,"CART (own, tuned)",Scaled partial sum,macro_f1,-0.0188,-0.0279,-0.0094,0.0048,True
+own,5,"CART (own, tuned)",Scaled partial sum,f1_mod,-0.0238,-0.0349,-0.0127,0.0055,True
+own,5,"CART (own, tuned)",Scaled partial sum,qwk,-0.0169,-0.0256,-0.0082,0.0044,True
+own,5,Logistic regression,Scaled partial sum,macro_f1,0.0029,-0.0046,0.0094,0.0038,False
+own,5,Logistic regression,Scaled partial sum,f1_mod,0.0023,-0.0062,0.0106,0.0044,False
+own,5,Logistic regression,Scaled partial sum,qwk,0.0027,-0.004,0.0083,0.0033,False
+own,6,"Forest (own, tuned)",Scaled partial sum,macro_f1,-0.0236,-0.0339,-0.0139,0.0053,True
+own,6,"Forest (own, tuned)",Scaled partial sum,f1_mod,-0.0238,-0.036,-0.0127,0.0063,True
+own,6,"Forest (own, tuned)",Scaled partial sum,qwk,-0.0226,-0.032,-0.0141,0.0048,True
+own,6,"Forest (own, tuned)","CART (own, tuned)",macro_f1,0.0124,0.0087,0.0164,0.002,True
+own,6,"Forest (own, tuned)","CART (own, tuned)",f1_mod,0.0188,0.0141,0.0236,0.0025,True
+own,6,"Forest (own, tuned)","CART (own, tuned)",qwk,0.0095,0.006,0.013,0.0018,True
+own,6,"CART (own, tuned)",Scaled partial sum,macro_f1,-0.036,-0.0476,-0.0257,0.0055,True
+own,6,"CART (own, tuned)",Scaled partial sum,f1_mod,-0.0426,-0.0549,-0.0295,0.0067,True
+own,6,"CART (own, tuned)",Scaled partial sum,qwk,-0.0321,-0.0428,-0.022,0.0051,True
+own,6,Logistic regression,Scaled partial sum,macro_f1,-0.0067,-0.0156,0.0017,0.0042,False
+own,6,Logistic regression,Scaled partial sum,f1_mod,-0.0065,-0.0171,0.004,0.0054,False
+own,6,Logistic regression,Scaled partial sum,qwk,-0.0067,-0.0145,0.0003,0.0036,False
+own,7,"Forest (own, tuned)",Scaled partial sum,macro_f1,-0.0262,-0.0497,-0.0096,0.0108,True
+own,7,"Forest (own, tuned)",Scaled partial sum,f1_mod,-0.0308,-0.0571,-0.01,0.0127,True
+own,7,"Forest (own, tuned)",Scaled partial sum,qwk,-0.0255,-0.0502,-0.0092,0.0108,True
+own,7,"Forest (own, tuned)","CART (own, tuned)",macro_f1,0.0283,0.0238,0.0344,0.0026,True
+own,7,"Forest (own, tuned)","CART (own, tuned)",f1_mod,0.0374,0.0324,0.044,0.003,True
+own,7,"Forest (own, tuned)","CART (own, tuned)",qwk,0.0239,0.0194,0.0297,0.0027,True
+own,7,"CART (own, tuned)",Scaled partial sum,macro_f1,-0.0545,-0.0805,-0.0382,0.0107,True
+own,7,"CART (own, tuned)",Scaled partial sum,f1_mod,-0.0682,-0.0965,-0.0487,0.0127,True
+own,7,"CART (own, tuned)",Scaled partial sum,qwk,-0.0494,-0.0749,-0.034,0.0109,True
+own,7,Logistic regression,Scaled partial sum,macro_f1,0.0114,0.0039,0.0193,0.0042,True
+own,7,Logistic regression,Scaled partial sum,f1_mod,0.0125,0.0035,0.0227,0.0051,True
+own,7,Logistic regression,Scaled partial sum,qwk,0.0088,0.0024,0.0165,0.0037,True
+own,8,"Forest (own, tuned)",Scaled partial sum,macro_f1,-0.0371,-0.0477,-0.028,0.005,True
+own,8,"Forest (own, tuned)",Scaled partial sum,f1_mod,-0.0414,-0.0523,-0.0306,0.0056,True
+own,8,"Forest (own, tuned)",Scaled partial sum,qwk,-0.0341,-0.0454,-0.0251,0.0049,True
+own,8,"Forest (own, tuned)","CART (own, tuned)",macro_f1,0.0359,0.0312,0.0419,0.0027,True
+own,8,"Forest (own, tuned)","CART (own, tuned)",f1_mod,0.0477,0.0419,0.0539,0.003,True
+own,8,"Forest (own, tuned)","CART (own, tuned)",qwk,0.03,0.025,0.036,0.003,True
+own,8,"CART (own, tuned)",Scaled partial sum,macro_f1,-0.073,-0.0856,-0.0633,0.0058,True
+own,8,"CART (own, tuned)",Scaled partial sum,f1_mod,-0.0891,-0.1011,-0.0783,0.0059,True
+own,8,"CART (own, tuned)",Scaled partial sum,qwk,-0.0641,-0.0786,-0.053,0.0063,True
+own,8,Logistic regression,Scaled partial sum,macro_f1,0.0049,0.0005,0.0098,0.0025,True
+own,8,Logistic regression,Scaled partial sum,f1_mod,0.0092,0.0034,0.0155,0.0032,True
+own,8,Logistic regression,Scaled partial sum,qwk,0.0034,-0.0,0.0074,0.002,False
+own,9,"Forest (own, tuned)",Scaled partial sum,macro_f1,-0.0594,-0.0682,-0.0515,0.0042,True
+own,9,"Forest (own, tuned)",Scaled partial sum,f1_mod,-0.073,-0.0811,-0.0659,0.0042,True
+own,9,"Forest (own, tuned)",Scaled partial sum,qwk,-0.0521,-0.0627,-0.0436,0.0048,True
+own,9,"Forest (own, tuned)","CART (own, tuned)",macro_f1,0.0572,0.0505,0.0656,0.004,True
+own,9,"Forest (own, tuned)","CART (own, tuned)",f1_mod,0.0732,0.0653,0.0801,0.0037,True
+own,9,"Forest (own, tuned)","CART (own, tuned)",qwk,0.0494,0.0413,0.0592,0.0047,True
+own,9,"CART (own, tuned)",Scaled partial sum,macro_f1,-0.1167,-0.131,-0.1039,0.0065,True
+own,9,"CART (own, tuned)",Scaled partial sum,f1_mod,-0.1461,-0.1563,-0.1364,0.0053,True
+own,9,"CART (own, tuned)",Scaled partial sum,qwk,-0.1015,-0.1189,-0.0873,0.0083,True
+own,9,Logistic regression,Scaled partial sum,macro_f1,0.0,0.0,0.0,0.0,False
+own,9,Logistic regression,Scaled partial sum,f1_mod,0.0,0.0,0.0,0.0,False
+own,9,Logistic regression,Scaled partial sum,qwk,0.0,0.0,0.0,0.0,False
+same,1,"Forest (own, tuned)",Scaled partial sum,macro_f1,-0.0048,-0.0135,0.0083,0.005,False
+same,1,"Forest (own, tuned)",Scaled partial sum,f1_mod,-0.0385,-0.0486,-0.0291,0.0053,True
+same,1,"Forest (own, tuned)",Scaled partial sum,qwk,0.0023,-0.0061,0.0134,0.0046,False
+same,1,"Forest (own, tuned)","CART (own, tuned)",macro_f1,0.0,0.0,0.0,0.0,False
+same,1,"Forest (own, tuned)","CART (own, tuned)",f1_mod,0.0,0.0,0.0,0.0,False
+same,1,"Forest (own, tuned)","CART (own, tuned)",qwk,0.0,0.0,0.0,0.0,False
+same,1,"CART (own, tuned)",Scaled partial sum,macro_f1,-0.0048,-0.0135,0.0083,0.005,False
+same,1,"CART (own, tuned)",Scaled partial sum,f1_mod,-0.0385,-0.0486,-0.0291,0.0053,True
+same,1,"CART (own, tuned)",Scaled partial sum,qwk,0.0023,-0.0061,0.0134,0.0046,False
+same,1,Logistic regression,Scaled partial sum,macro_f1,-0.0042,-0.0271,0.0202,0.0129,False
+same,1,Logistic regression,Scaled partial sum,f1_mod,-0.1132,-0.1351,-0.0894,0.011,True
+same,1,Logistic regression,Scaled partial sum,qwk,0.0335,0.0111,0.0571,0.0127,True
+same,2,"Forest (own, tuned)",Scaled partial sum,macro_f1,0.0,0.0,0.0,0.0,False
+same,2,"Forest (own, tuned)",Scaled partial sum,f1_mod,0.0,0.0,0.0,0.0,False
+same,2,"Forest (own, tuned)",Scaled partial sum,qwk,0.0,0.0,0.0,0.0,False
+same,2,"Forest (own, tuned)","CART (own, tuned)",macro_f1,0.0,0.0,0.0,0.0,False
+same,2,"Forest (own, tuned)","CART (own, tuned)",f1_mod,0.0,0.0,0.0,0.0,False
+same,2,"Forest (own, tuned)","CART (own, tuned)",qwk,0.0,0.0,0.0,0.0,False
+same,2,"CART (own, tuned)",Scaled partial sum,macro_f1,0.0,0.0,0.0,0.0,False
+same,2,"CART (own, tuned)",Scaled partial sum,f1_mod,0.0,0.0,0.0,0.0,False
+same,2,"CART (own, tuned)",Scaled partial sum,qwk,0.0,0.0,0.0,0.0,False
+same,2,Logistic regression,Scaled partial sum,macro_f1,0.0,0.0,0.0,0.0,False
+same,2,Logistic regression,Scaled partial sum,f1_mod,0.0,0.0,0.0,0.0,False
+same,2,Logistic regression,Scaled partial sum,qwk,0.0,0.0,0.0,0.0,False
+same,3,"Forest (own, tuned)",Scaled partial sum,macro_f1,-0.0004,-0.0019,0.0013,0.0008,False
+same,3,"Forest (own, tuned)",Scaled partial sum,f1_mod,-0.0033,-0.0053,-0.0011,0.0011,True
+same,3,"Forest (own, tuned)",Scaled partial sum,qwk,0.0012,-0.0003,0.0028,0.0008,False
+same,3,"Forest (own, tuned)","CART (own, tuned)",macro_f1,-0.0002,-0.0009,0.0005,0.0003,False
+same,3,"Forest (own, tuned)","CART (own, tuned)",f1_mod,-0.0007,-0.0017,0.0003,0.0005,False
+same,3,"Forest (own, tuned)","CART (own, tuned)",qwk,0.0,-0.0006,0.0006,0.0003,False
+same,3,"CART (own, tuned)",Scaled partial sum,macro_f1,-0.0002,-0.0015,0.0015,0.0008,False
+same,3,"CART (own, tuned)",Scaled partial sum,f1_mod,-0.0026,-0.0045,-0.0006,0.001,True
+same,3,"CART (own, tuned)",Scaled partial sum,qwk,0.0012,-0.0002,0.003,0.0008,False
+same,3,Logistic regression,Scaled partial sum,macro_f1,0.0003,-0.0002,0.0008,0.0003,False
+same,3,Logistic regression,Scaled partial sum,f1_mod,-0.0001,-0.0008,0.0005,0.0003,False
+same,3,Logistic regression,Scaled partial sum,qwk,0.0005,0.0001,0.0011,0.0003,True
+same,4,"Forest (own, tuned)",Scaled partial sum,macro_f1,-0.0045,-0.008,-0.0009,0.0019,True
+same,4,"Forest (own, tuned)",Scaled partial sum,f1_mod,-0.0054,-0.0089,-0.0011,0.0022,True
+same,4,"Forest (own, tuned)",Scaled partial sum,qwk,-0.004,-0.0069,-0.0009,0.0017,True
+same,4,"Forest (own, tuned)","CART (own, tuned)",macro_f1,-0.0026,-0.0061,0.0014,0.0019,False
+same,4,"Forest (own, tuned)","CART (own, tuned)",f1_mod,-0.0029,-0.0072,0.002,0.0022,False
+same,4,"Forest (own, tuned)","CART (own, tuned)",qwk,-0.0023,-0.0055,0.0008,0.0017,False
+same,4,"CART (own, tuned)",Scaled partial sum,macro_f1,-0.002,-0.0038,-0.0001,0.001,True
+same,4,"CART (own, tuned)",Scaled partial sum,f1_mod,-0.0025,-0.0046,-0.0001,0.0012,True
+same,4,"CART (own, tuned)",Scaled partial sum,qwk,-0.0017,-0.0032,-0.0,0.0009,True
+same,4,Logistic regression,Scaled partial sum,macro_f1,0.0002,-0.0019,0.0022,0.001,False
+same,4,Logistic regression,Scaled partial sum,f1_mod,0.001,-0.0014,0.0036,0.0012,False
+same,4,Logistic regression,Scaled partial sum,qwk,-0.0001,-0.0019,0.0016,0.0009,False
+same,5,"Forest (own, tuned)",Scaled partial sum,macro_f1,-0.0018,-0.0065,0.0033,0.0025,False
+same,5,"Forest (own, tuned)",Scaled partial sum,f1_mod,-0.0038,-0.0093,0.0024,0.0028,False
+same,5,"Forest (own, tuned)",Scaled partial sum,qwk,-0.0015,-0.0057,0.0029,0.0023,False
+same,5,"Forest (own, tuned)","CART (own, tuned)",macro_f1,0.0182,0.0061,0.0405,0.0103,True
+same,5,"Forest (own, tuned)","CART (own, tuned)",f1_mod,0.0224,0.0082,0.0471,0.0117,True
+same,5,"Forest (own, tuned)","CART (own, tuned)",qwk,0.0173,0.005,0.0426,0.0106,True
+same,5,"CART (own, tuned)",Scaled partial sum,macro_f1,-0.02,-0.0413,-0.0052,0.0102,True
+same,5,"CART (own, tuned)",Scaled partial sum,f1_mod,-0.0262,-0.0501,-0.0092,0.0116,True
+same,5,"CART (own, tuned)",Scaled partial sum,qwk,-0.0189,-0.0419,-0.0046,0.0105,True
+same,5,Logistic regression,Scaled partial sum,macro_f1,0.0052,0.0014,0.0091,0.0019,True
+same,5,Logistic regression,Scaled partial sum,f1_mod,0.0038,0.0,0.0076,0.002,True
+same,5,Logistic regression,Scaled partial sum,qwk,0.0053,0.0019,0.0087,0.0017,True
+same,6,"Forest (own, tuned)",Scaled partial sum,macro_f1,-0.0117,-0.0187,-0.0057,0.0033,True
+same,6,"Forest (own, tuned)",Scaled partial sum,f1_mod,-0.0095,-0.0171,-0.0025,0.0038,True
+same,6,"Forest (own, tuned)",Scaled partial sum,qwk,-0.0125,-0.0186,-0.0071,0.0029,True
+same,6,"Forest (own, tuned)","CART (own, tuned)",macro_f1,0.017,0.0123,0.023,0.0028,True
+same,6,"Forest (own, tuned)","CART (own, tuned)",f1_mod,0.0251,0.0191,0.0322,0.0034,True
+same,6,"Forest (own, tuned)","CART (own, tuned)",qwk,0.0135,0.0092,0.0196,0.0026,True
+same,6,"CART (own, tuned)",Scaled partial sum,macro_f1,-0.0287,-0.0353,-0.0231,0.0032,True
+same,6,"CART (own, tuned)",Scaled partial sum,f1_mod,-0.0346,-0.0426,-0.0279,0.0037,True
+same,6,"CART (own, tuned)",Scaled partial sum,qwk,-0.026,-0.0325,-0.0206,0.0032,True
+same,6,Logistic regression,Scaled partial sum,macro_f1,-0.0,-0.0032,0.0037,0.0018,False
+same,6,Logistic regression,Scaled partial sum,f1_mod,0.002,-0.0021,0.0069,0.0023,False
+same,6,Logistic regression,Scaled partial sum,qwk,-0.001,-0.0036,0.0018,0.0015,False
+same,7,"Forest (own, tuned)",Scaled partial sum,macro_f1,-0.0186,-0.025,-0.013,0.0031,True
+same,7,"Forest (own, tuned)",Scaled partial sum,f1_mod,-0.0216,-0.0286,-0.0145,0.0036,True
+same,7,"Forest (own, tuned)",Scaled partial sum,qwk,-0.0172,-0.0237,-0.012,0.0029,True
+same,7,"Forest (own, tuned)","CART (own, tuned)",macro_f1,0.0269,0.0206,0.0336,0.003,True
+same,7,"Forest (own, tuned)","CART (own, tuned)",f1_mod,0.0356,0.0281,0.0427,0.0036,True
+same,7,"Forest (own, tuned)","CART (own, tuned)",qwk,0.0232,0.0173,0.03,0.003,True
+same,7,"CART (own, tuned)",Scaled partial sum,macro_f1,-0.0455,-0.0534,-0.0394,0.0036,True
+same,7,"CART (own, tuned)",Scaled partial sum,f1_mod,-0.0572,-0.0651,-0.05,0.004,True
+same,7,"CART (own, tuned)",Scaled partial sum,qwk,-0.0404,-0.0486,-0.034,0.004,True
+same,7,Logistic regression,Scaled partial sum,macro_f1,0.0023,-0.0006,0.0059,0.0017,False
+same,7,Logistic regression,Scaled partial sum,f1_mod,0.0018,-0.0017,0.0052,0.0019,False
+same,7,Logistic regression,Scaled partial sum,qwk,0.0022,-0.0005,0.0052,0.0015,False
+same,8,"Forest (own, tuned)",Scaled partial sum,macro_f1,-0.0322,-0.0413,-0.0249,0.0042,True
+same,8,"Forest (own, tuned)",Scaled partial sum,f1_mod,-0.0348,-0.0428,-0.026,0.0043,True
+same,8,"Forest (own, tuned)",Scaled partial sum,qwk,-0.0302,-0.0397,-0.0228,0.0042,True
+same,8,"Forest (own, tuned)","CART (own, tuned)",macro_f1,0.0371,0.0318,0.0425,0.0031,True
+same,8,"Forest (own, tuned)","CART (own, tuned)",f1_mod,0.0489,0.0429,0.0546,0.0032,True
+same,8,"Forest (own, tuned)","CART (own, tuned)",qwk,0.0309,0.0256,0.037,0.0032,True
+same,8,"CART (own, tuned)",Scaled partial sum,macro_f1,-0.0693,-0.0807,-0.0604,0.0051,True
+same,8,"CART (own, tuned)",Scaled partial sum,f1_mod,-0.0837,-0.0926,-0.0747,0.0046,True
+same,8,"CART (own, tuned)",Scaled partial sum,qwk,-0.0611,-0.0748,-0.0515,0.0059,True
+same,8,Logistic regression,Scaled partial sum,macro_f1,0.0041,0.0002,0.0085,0.0023,True
+same,8,Logistic regression,Scaled partial sum,f1_mod,0.0074,0.0024,0.0133,0.003,True
+same,8,Logistic regression,Scaled partial sum,qwk,0.0022,-0.0012,0.0062,0.002,False
+same,9,"Forest (own, tuned)",Scaled partial sum,macro_f1,-0.0594,-0.0682,-0.0515,0.0042,True
+same,9,"Forest (own, tuned)",Scaled partial sum,f1_mod,-0.073,-0.0811,-0.0659,0.0042,True
+same,9,"Forest (own, tuned)",Scaled partial sum,qwk,-0.0521,-0.0627,-0.0436,0.0048,True
+same,9,"Forest (own, tuned)","CART (own, tuned)",macro_f1,0.0572,0.0505,0.0656,0.004,True
+same,9,"Forest (own, tuned)","CART (own, tuned)",f1_mod,0.0732,0.0653,0.0801,0.0037,True
+same,9,"Forest (own, tuned)","CART (own, tuned)",qwk,0.0494,0.0413,0.0592,0.0047,True
+same,9,"CART (own, tuned)",Scaled partial sum,macro_f1,-0.1167,-0.131,-0.1039,0.0065,True
+same,9,"CART (own, tuned)",Scaled partial sum,f1_mod,-0.1461,-0.1563,-0.1364,0.0053,True
+same,9,"CART (own, tuned)",Scaled partial sum,qwk,-0.1015,-0.1189,-0.0873,0.0083,True
+same,9,Logistic regression,Scaled partial sum,macro_f1,0.0,0.0,0.0,0.0,False
+same,9,Logistic regression,Scaled partial sum,f1_mod,0.0,0.0,0.0,0.0,False
+same,9,Logistic regression,Scaled partial sum,qwk,0.0,0.0,0.0,0.0,False
+ref,2,Scaled partial sum,"PHQ-2 (items 1,2, tuned cutoffs)",macro_f1,0.0664,0.052,0.0828,0.0081,True
+ref,2,Scaled partial sum,"PHQ-2 (items 1,2, tuned cutoffs)",f1_mod,0.1034,0.0867,0.1217,0.0093,True
+ref,2,Scaled partial sum,"PHQ-2 (items 1,2, tuned cutoffs)",qwk,0.0522,0.0391,0.0692,0.008,True
+ref,2,"CART (own, tuned)","PHQ-2 (items 1,2, tuned cutoffs)",macro_f1,0.0664,0.052,0.0828,0.0081,True
+ref,2,"CART (own, tuned)","PHQ-2 (items 1,2, tuned cutoffs)",f1_mod,0.1034,0.0867,0.1217,0.0093,True
+ref,2,"CART (own, tuned)","PHQ-2 (items 1,2, tuned cutoffs)",qwk,0.0522,0.0391,0.0692,0.008,True
+ref,2,Scaled partial sum,"Faro rule (items 2,4,8, frozen)",macro_f1,0.0286,0.0072,0.0502,0.0117,True
+ref,2,Scaled partial sum,"Faro rule (items 2,4,8, frozen)",f1_mod,0.0109,-0.0102,0.0282,0.0103,False
+ref,2,Scaled partial sum,"Faro rule (items 2,4,8, frozen)",qwk,0.0364,0.0165,0.0592,0.0114,True
+ref,2,"CART (own, tuned)","Faro rule (items 2,4,8, frozen)",macro_f1,0.0286,0.0072,0.0502,0.0117,True
+ref,2,"CART (own, tuned)","Faro rule (items 2,4,8, frozen)",f1_mod,0.0109,-0.0102,0.0282,0.0103,False
+ref,2,"CART (own, tuned)","Faro rule (items 2,4,8, frozen)",qwk,0.0364,0.0165,0.0592,0.0114,True
+ref,3,Scaled partial sum,"Faro rule (items 2,4,8, frozen)",macro_f1,0.072,0.0509,0.0955,0.0114,True
+ref,3,Scaled partial sum,"Faro rule (items 2,4,8, frozen)",f1_mod,0.0739,0.0579,0.0933,0.0093,True
+ref,3,Scaled partial sum,"Faro rule (items 2,4,8, frozen)",qwk,0.0706,0.0491,0.0952,0.0115,True
+ref,3,"CART (own, tuned)","Faro rule (items 2,4,8, frozen)",macro_f1,0.069,0.0483,0.0921,0.0116,True
+ref,3,"CART (own, tuned)","Faro rule (items 2,4,8, frozen)",f1_mod,0.0641,0.0457,0.0838,0.01,True
+ref,3,"CART (own, tuned)","Faro rule (items 2,4,8, frozen)",qwk,0.0709,0.0492,0.0948,0.0117,True
+ref,3,Scaled partial sum,"Faro-style tree (own CART, depth 2, items 2,4,8)",macro_f1,0.0782,0.0602,0.103,0.0115,True
+ref,3,Scaled partial sum,"Faro-style tree (own CART, depth 2, items 2,4,8)",f1_mod,0.1115,0.0931,0.1364,0.0118,True
+ref,3,Scaled partial sum,"Faro-style tree (own CART, depth 2, items 2,4,8)",qwk,0.0647,0.0457,0.0926,0.012,True
+ref,3,"CART (own, tuned)","Faro-style tree (own CART, depth 2, items 2,4,8)",macro_f1,0.0751,0.0582,0.1008,0.0111,True
+ref,3,"CART (own, tuned)","Faro-style tree (own CART, depth 2, items 2,4,8)",f1_mod,0.1016,0.0835,0.1251,0.0115,True
+ref,3,"CART (own, tuned)","Faro-style tree (own CART, depth 2, items 2,4,8)",qwk,0.065,0.0468,0.0921,0.0117,True

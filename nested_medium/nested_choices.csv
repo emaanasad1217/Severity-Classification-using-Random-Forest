@@ -1,0 +1,451 @@
+k,fold,model,mode,items,params,inner_macro_f1,outer_macro_f1
+1,0,Scaled partial sum,own,6,"cut<=0,<=2",0.6569,0.6589
+1,1,Scaled partial sum,own,2,"cut<=0,<=2",0.6407,0.7128
+1,2,Scaled partial sum,own,2,"cut<=0,<=2",0.6609,0.6449
+1,3,Scaled partial sum,own,6,"cut<=0,<=2",0.6735,0.5867
+1,4,Scaled partial sum,own,2,"cut<=0,<=2",0.665,0.626
+1,0,Scaled partial sum,same,6,"cut<=0,<=2",0.6569,0.6589
+1,1,Scaled partial sum,same,2,"cut<=0,<=2",0.6407,0.7128
+1,2,Scaled partial sum,same,2,"cut<=0,<=2",0.6609,0.6449
+1,3,Scaled partial sum,same,6,"cut<=0,<=2",0.6735,0.5867
+1,4,Scaled partial sum,same,2,"cut<=0,<=2",0.665,0.626
+1,0,Logistic regression,own,6,-,0.6569,0.6589
+1,1,Logistic regression,own,6,-,0.6344,0.7354
+1,2,Logistic regression,own,6,-,0.6601,0.6448
+1,3,Logistic regression,own,6,-,0.6735,0.5867
+1,4,Logistic regression,own,6,-,0.6611,0.643
+1,0,Logistic regression,same,6,-,0.6569,0.6589
+1,1,Logistic regression,same,2,-,0.6211,0.6434
+1,2,Logistic regression,same,2,-,0.6522,0.6384
+1,3,Logistic regression,same,6,-,0.6735,0.5867
+1,4,Logistic regression,same,2,-,0.632,0.6343
+1,0,Lookup (CV),own,6,-,0.6569,0.6589
+1,1,Lookup (CV),own,2,-,0.6319,0.6434
+1,2,Lookup (CV),own,2,-,0.6609,0.6449
+1,3,Lookup (CV),own,6,-,0.6735,0.5867
+1,4,Lookup (CV),own,6,-,0.6611,0.643
+1,0,Lookup (CV),same,6,-,0.6569,0.6589
+1,1,Lookup (CV),same,2,-,0.6319,0.6434
+1,2,Lookup (CV),same,2,-,0.6609,0.6449
+1,3,Lookup (CV),same,6,-,0.6735,0.5867
+1,4,Lookup (CV),same,2,-,0.632,0.626
+1,0,"CART (own, tuned)",own,6,"depth=2,leaf=1",0.6569,0.6589
+1,1,"CART (own, tuned)",own,2,"depth=2,leaf=1",0.6319,0.6434
+1,2,"CART (own, tuned)",own,2,"depth=2,leaf=1",0.6609,0.6449
+1,3,"CART (own, tuned)",own,6,"depth=2,leaf=1",0.6735,0.5867
+1,4,"CART (own, tuned)",own,6,"depth=2,leaf=1",0.6611,0.643
+1,0,"CART (own, tuned)",same,6,"depth=2,leaf=1",0.6569,0.6589
+1,1,"CART (own, tuned)",same,2,"depth=2,leaf=1",0.6319,0.6434
+1,2,"CART (own, tuned)",same,2,"depth=2,leaf=1",0.6609,0.6449
+1,3,"CART (own, tuned)",same,6,"depth=2,leaf=1",0.6735,0.5867
+1,4,"CART (own, tuned)",same,2,"depth=2,leaf=1",0.632,0.626
+1,0,"Forest (own, tuned)",own,6,"leaf=5,mf=sqrt,B=100",0.6569,0.6589
+1,1,"Forest (own, tuned)",own,2,"leaf=5,mf=sqrt,B=100",0.6319,0.7128
+1,2,"Forest (own, tuned)",own,2,"leaf=5,mf=sqrt,B=100",0.6609,0.6449
+1,3,"Forest (own, tuned)",own,6,"leaf=5,mf=sqrt,B=100",0.6735,0.5867
+1,4,"Forest (own, tuned)",own,6,"leaf=5,mf=sqrt,B=100",0.6611,0.643
+1,0,"Forest (own, tuned)",same,6,"leaf=5,mf=sqrt,B=100",0.6569,0.6589
+1,1,"Forest (own, tuned)",same,2,"leaf=5,mf=sqrt,B=100",0.6319,0.7128
+1,2,"Forest (own, tuned)",same,2,"leaf=5,mf=sqrt,B=100",0.6609,0.6449
+1,3,"Forest (own, tuned)",same,6,"leaf=5,mf=sqrt,B=100",0.6735,0.5867
+1,4,"Forest (own, tuned)",same,2,"leaf=5,mf=sqrt,B=100",0.6508,0.626
+2,0,Scaled partial sum,own,4-6,"cut<=2,<=5",0.7776,0.7598
+2,1,Scaled partial sum,own,4-6,"cut<=2,<=5",0.7673,0.7986
+2,2,Scaled partial sum,own,4-6,"cut<=2,<=5",0.7758,0.7682
+2,3,Scaled partial sum,own,4-6,"cut<=2,<=5",0.7749,0.7746
+2,4,Scaled partial sum,own,4-6,"cut<=2,<=5",0.7778,0.763
+2,0,Scaled partial sum,same,4-6,"cut<=2,<=5",0.7776,0.7598
+2,1,Scaled partial sum,same,4-6,"cut<=2,<=5",0.7673,0.7986
+2,2,Scaled partial sum,same,4-6,"cut<=2,<=5",0.7758,0.7682
+2,3,Scaled partial sum,same,4-6,"cut<=2,<=5",0.7749,0.7746
+2,4,Scaled partial sum,same,4-6,"cut<=2,<=5",0.7778,0.763
+2,0,Logistic regression,own,4-6,-,0.7776,0.7598
+2,1,Logistic regression,own,4-6,-,0.7673,0.7986
+2,2,Logistic regression,own,4-6,-,0.7758,0.7682
+2,3,Logistic regression,own,4-6,-,0.7749,0.7746
+2,4,Logistic regression,own,4-6,-,0.7778,0.763
+2,0,Logistic regression,same,4-6,-,0.7776,0.7598
+2,1,Logistic regression,same,4-6,-,0.7673,0.7986
+2,2,Logistic regression,same,4-6,-,0.7758,0.7682
+2,3,Logistic regression,same,4-6,-,0.7749,0.7746
+2,4,Logistic regression,same,4-6,-,0.7778,0.763
+2,0,Lookup (CV),own,4-6,-,0.777,0.7598
+2,1,Lookup (CV),own,4-6,-,0.7673,0.7986
+2,2,Lookup (CV),own,4-6,-,0.7758,0.7682
+2,3,Lookup (CV),own,4-6,-,0.7749,0.7746
+2,4,Lookup (CV),own,4-6,-,0.7778,0.763
+2,0,Lookup (CV),same,4-6,-,0.777,0.7598
+2,1,Lookup (CV),same,4-6,-,0.7673,0.7986
+2,2,Lookup (CV),same,4-6,-,0.7758,0.7682
+2,3,Lookup (CV),same,4-6,-,0.7749,0.7746
+2,4,Lookup (CV),same,4-6,-,0.7778,0.763
+2,0,"CART (own, tuned)",own,4-6,"depth=4,leaf=1",0.777,0.7598
+2,1,"CART (own, tuned)",own,4-6,"depth=4,leaf=1",0.7673,0.7986
+2,2,"CART (own, tuned)",own,4-6,"depth=5,leaf=1",0.7758,0.7682
+2,3,"CART (own, tuned)",own,4-6,"depth=4,leaf=1",0.7749,0.7746
+2,4,"CART (own, tuned)",own,4-6,"depth=4,leaf=1",0.7778,0.763
+2,0,"CART (own, tuned)",same,4-6,"depth=4,leaf=1",0.777,0.7598
+2,1,"CART (own, tuned)",same,4-6,"depth=4,leaf=1",0.7673,0.7986
+2,2,"CART (own, tuned)",same,4-6,"depth=5,leaf=1",0.7758,0.7682
+2,3,"CART (own, tuned)",same,4-6,"depth=4,leaf=1",0.7749,0.7746
+2,4,"CART (own, tuned)",same,4-6,"depth=4,leaf=1",0.7778,0.763
+2,0,"Forest (own, tuned)",own,4-6,"leaf=5,mf=sqrt,B=100",0.7776,0.7598
+2,1,"Forest (own, tuned)",own,4-6,"leaf=5,mf=sqrt,B=100",0.7673,0.7986
+2,2,"Forest (own, tuned)",own,4-6,"leaf=5,mf=sqrt,B=100",0.7758,0.7682
+2,3,"Forest (own, tuned)",own,4-6,"leaf=5,mf=sqrt,B=100",0.7749,0.7746
+2,4,"Forest (own, tuned)",own,4-6,"leaf=5,mf=sqrt,B=100",0.7778,0.763
+2,0,"Forest (own, tuned)",same,4-6,"leaf=5,mf=sqrt,B=100",0.7776,0.7598
+2,1,"Forest (own, tuned)",same,4-6,"leaf=5,mf=sqrt,B=100",0.7673,0.7986
+2,2,"Forest (own, tuned)",same,4-6,"leaf=5,mf=sqrt,B=100",0.7758,0.7682
+2,3,"Forest (own, tuned)",same,4-6,"leaf=5,mf=sqrt,B=100",0.7749,0.7746
+2,4,"Forest (own, tuned)",same,4-6,"leaf=5,mf=sqrt,B=100",0.7778,0.763
+3,0,Scaled partial sum,own,2-4-7,"cut<=3,<=7",0.824,0.8084
+3,1,Scaled partial sum,own,2-4-7,"cut<=3,<=7",0.8207,0.8226
+3,2,Scaled partial sum,own,1-4-6,"cut<=3,<=7",0.8206,0.8111
+3,3,Scaled partial sum,own,2-4-7,"cut<=3,<=7",0.8223,0.8182
+3,4,Scaled partial sum,own,2-4-7,"cut<=3,<=7",0.8209,0.8236
+3,0,Scaled partial sum,same,2-4-7,"cut<=3,<=7",0.824,0.8084
+3,1,Scaled partial sum,same,2-4-7,"cut<=3,<=7",0.8207,0.8226
+3,2,Scaled partial sum,same,1-4-6,"cut<=3,<=7",0.8206,0.8111
+3,3,Scaled partial sum,same,2-4-7,"cut<=3,<=7",0.8223,0.8182
+3,4,Scaled partial sum,same,2-4-7,"cut<=3,<=7",0.8209,0.8236
+3,0,Logistic regression,own,2-5-7,-,0.8247,0.8097
+3,1,Logistic regression,own,2-4-7,-,0.8211,0.8229
+3,2,Logistic regression,own,1-4-6,-,0.8206,0.8111
+3,3,Logistic regression,own,2-5-7,-,0.8273,0.8063
+3,4,Logistic regression,own,2-5-7,-,0.8234,0.8207
+3,0,Logistic regression,same,2-4-7,-,0.8242,0.81
+3,1,Logistic regression,same,2-4-7,-,0.8211,0.8229
+3,2,Logistic regression,same,1-4-6,-,0.8206,0.8111
+3,3,Logistic regression,same,2-4-7,-,0.8225,0.8182
+3,4,Logistic regression,same,2-4-7,-,0.8213,0.8233
+3,0,Lookup (CV),own,2-4-7,-,0.8247,0.8099
+3,1,Lookup (CV),own,2-4-7,-,0.822,0.8226
+3,2,Lookup (CV),own,1-4-6,-,0.8203,0.8072
+3,3,Lookup (CV),own,2-5-7,-,0.8223,0.8063
+3,4,Lookup (CV),own,2-4-7,-,0.822,0.8251
+3,0,Lookup (CV),same,2-4-7,-,0.8247,0.8099
+3,1,Lookup (CV),same,2-4-7,-,0.822,0.8226
+3,2,Lookup (CV),same,1-4-6,-,0.8203,0.8072
+3,3,Lookup (CV),same,2-4-7,-,0.822,0.8209
+3,4,Lookup (CV),same,2-4-7,-,0.822,0.8251
+3,0,"CART (own, tuned)",own,2-4-7,"depth=8,leaf=1",0.8247,0.8099
+3,1,"CART (own, tuned)",own,2-4-7,"depth=8,leaf=1",0.822,0.8226
+3,2,"CART (own, tuned)",own,1-4-6,"depth=8,leaf=1",0.8203,0.8072
+3,3,"CART (own, tuned)",own,2-5-7,"depth=8,leaf=1",0.8223,0.8063
+3,4,"CART (own, tuned)",own,2-4-7,"depth=8,leaf=1",0.822,0.8251
+3,0,"CART (own, tuned)",same,2-4-7,"depth=8,leaf=1",0.8247,0.8099
+3,1,"CART (own, tuned)",same,2-4-7,"depth=8,leaf=1",0.822,0.8226
+3,2,"CART (own, tuned)",same,1-4-6,"depth=8,leaf=1",0.8203,0.8072
+3,3,"CART (own, tuned)",same,2-4-7,"depth=8,leaf=1",0.822,0.8209
+3,4,"CART (own, tuned)",same,2-4-7,"depth=8,leaf=1",0.822,0.8251
+3,0,"Forest (own, tuned)",own,2-4-7,"leaf=5,mf=sqrt,B=100",0.825,0.8087
+3,1,"Forest (own, tuned)",own,2-4-7,"leaf=5,mf=all,B=100",0.8219,0.8226
+3,2,"Forest (own, tuned)",own,1-4-6,"leaf=5,mf=sqrt,B=100",0.8204,0.808
+3,3,"Forest (own, tuned)",own,2-5-7,"leaf=5,mf=all,B=100",0.8223,0.8063
+3,4,"Forest (own, tuned)",own,2-4-7,"leaf=5,mf=all,B=100",0.8221,0.8251
+3,0,"Forest (own, tuned)",same,2-4-7,"leaf=5,mf=sqrt,B=100",0.825,0.8087
+3,1,"Forest (own, tuned)",same,2-4-7,"leaf=5,mf=all,B=100",0.8219,0.8226
+3,2,"Forest (own, tuned)",same,1-4-6,"leaf=5,mf=sqrt,B=100",0.8204,0.808
+3,3,"Forest (own, tuned)",same,2-4-7,"leaf=5,mf=sqrt,B=100",0.822,0.8209
+3,4,"Forest (own, tuned)",same,2-4-7,"leaf=5,mf=all,B=100",0.8221,0.8251
+4,0,Scaled partial sum,own,1-5-6-7,"cut<=4,<=9",0.8551,0.8308
+4,1,Scaled partial sum,own,1-2-5-7,"cut<=4,<=9",0.8489,0.855
+4,2,Scaled partial sum,own,1-3-6-7,"cut<=4,<=9",0.8517,0.8541
+4,3,Scaled partial sum,own,1-5-6-8,"cut<=3,<=8",0.8559,0.8034
+4,4,Scaled partial sum,own,1-5-6-7,"cut<=4,<=9",0.8528,0.8433
+4,0,Scaled partial sum,same,1-5-6-7,"cut<=4,<=9",0.8551,0.8308
+4,1,Scaled partial sum,same,1-2-5-7,"cut<=4,<=9",0.8489,0.855
+4,2,Scaled partial sum,same,1-3-6-7,"cut<=4,<=9",0.8517,0.8541
+4,3,Scaled partial sum,same,1-5-6-8,"cut<=3,<=8",0.8559,0.8034
+4,4,Scaled partial sum,same,1-5-6-7,"cut<=4,<=9",0.8528,0.8433
+4,0,Logistic regression,own,1-4-6-8,-,0.8571,0.8301
+4,1,Logistic regression,own,1-4-6-8,-,0.8514,0.8582
+4,2,Logistic regression,own,1-4-6-8,-,0.853,0.8546
+4,3,Logistic regression,own,2-5-7-9,-,0.862,0.83
+4,4,Logistic regression,own,2-5-7-9,-,0.8542,0.8489
+4,0,Logistic regression,same,1-5-6-7,-,0.856,0.8318
+4,1,Logistic regression,same,1-2-5-7,-,0.849,0.8544
+4,2,Logistic regression,same,1-3-6-7,-,0.8519,0.8541
+4,3,Logistic regression,same,1-5-6-8,-,0.8558,0.8025
+4,4,Logistic regression,same,1-5-6-7,-,0.8536,0.8454
+4,0,Lookup (CV),own,1-3-6-7,-,0.8515,0.8375
+4,1,Lookup (CV),own,2-5-7-9,-,0.8465,0.8588
+4,2,Lookup (CV),own,2-5-7-9,-,0.8487,0.8495
+4,3,Lookup (CV),own,2-5-7-9,-,0.8537,0.8281
+4,4,Lookup (CV),own,2-3-5-7,-,0.8491,0.8414
+4,0,Lookup (CV),same,1-5-6-7,-,0.8493,0.8297
+4,1,Lookup (CV),same,1-2-5-7,-,0.8108,0.8541
+4,2,Lookup (CV),same,1-3-6-7,-,0.8464,0.8503
+4,3,Lookup (CV),same,1-5-6-8,-,0.8447,0.8022
+4,4,Lookup (CV),same,1-5-6-7,-,0.8464,0.8399
+4,0,"CART (own, tuned)",own,1-3-6-7,"depth=None,leaf=5",0.8515,0.8379
+4,1,"CART (own, tuned)",own,2-5-7-9,"depth=None,leaf=5",0.8467,0.8589
+4,2,"CART (own, tuned)",own,2-5-7-9,"depth=None,leaf=5",0.8489,0.8498
+4,3,"CART (own, tuned)",own,2-5-7-9,"depth=None,leaf=5",0.854,0.8282
+4,4,"CART (own, tuned)",own,2-3-5-7,"depth=None,leaf=1",0.8491,0.8414
+4,0,"CART (own, tuned)",same,1-5-6-7,"depth=None,leaf=1",0.8493,0.8297
+4,1,"CART (own, tuned)",same,1-2-5-7,"depth=None,leaf=5",0.811,0.8541
+4,2,"CART (own, tuned)",same,1-3-6-7,"depth=None,leaf=5",0.8465,0.8503
+4,3,"CART (own, tuned)",same,1-5-6-8,"depth=None,leaf=1",0.8447,0.8022
+4,4,"CART (own, tuned)",same,1-5-6-7,"depth=None,leaf=5",0.8465,0.8399
+4,0,"Forest (own, tuned)",own,1-5-6-8,"leaf=25,mf=sqrt,B=100",0.852,0.8311
+4,1,"Forest (own, tuned)",own,2-5-7-9,"leaf=25,mf=sqrt,B=100",0.8457,0.8557
+4,2,"Forest (own, tuned)",own,2-3-5-7,"leaf=25,mf=all,B=100",0.8487,0.8427
+4,3,"Forest (own, tuned)",own,2-5-7-9,"leaf=5,mf=sqrt,B=100",0.8545,0.8251
+4,4,"Forest (own, tuned)",own,2-3-5-7,"leaf=25,mf=all,B=100",0.8511,0.8416
+4,0,"Forest (own, tuned)",same,1-5-6-7,"leaf=25,mf=all,B=100",0.8505,0.8298
+4,1,"Forest (own, tuned)",same,1-2-5-7,"leaf=5,mf=sqrt,B=100",0.8444,0.8528
+4,2,"Forest (own, tuned)",same,1-3-6-7,"leaf=5,mf=all,B=100",0.8463,0.8509
+4,3,"Forest (own, tuned)",same,1-5-6-8,"leaf=5,mf=all,B=100",0.8509,0.802
+4,4,"Forest (own, tuned)",same,1-5-6-7,"leaf=25,mf=all,B=100",0.8476,0.8449
+5,0,Scaled partial sum,own,1-4-5-6-8,"cut<=5,<=11",0.8847,0.8591
+5,1,Scaled partial sum,own,1-3-5-6-8,"cut<=5,<=11",0.8808,0.8823
+5,2,Scaled partial sum,own,2-4-5-6-8,"cut<=5,<=11",0.8785,0.8867
+5,3,Scaled partial sum,own,1-3-5-6-8,"cut<=5,<=11",0.8828,0.8755
+5,4,Scaled partial sum,own,1-3-5-6-8,"cut<=5,<=11",0.8811,0.8823
+5,0,Scaled partial sum,same,1-4-5-6-8,"cut<=5,<=11",0.8847,0.8591
+5,1,Scaled partial sum,same,1-3-5-6-8,"cut<=5,<=11",0.8808,0.8823
+5,2,Scaled partial sum,same,2-4-5-6-8,"cut<=5,<=11",0.8785,0.8867
+5,3,Scaled partial sum,same,1-3-5-6-8,"cut<=5,<=11",0.8828,0.8755
+5,4,Scaled partial sum,same,1-3-5-6-8,"cut<=5,<=11",0.8811,0.8823
+5,0,Logistic regression,own,1-3-5-6-8,-,0.8897,0.872
+5,1,Logistic regression,own,1-3-5-6-8,-,0.8865,0.89
+5,2,Logistic regression,own,1-3-5-6-8,-,0.884,0.8944
+5,3,Logistic regression,own,2-3-5-7-9,-,0.8891,0.8536
+5,4,Logistic regression,own,1-3-5-6-8,-,0.886,0.8892
+5,0,Logistic regression,same,1-4-5-6-8,-,0.8863,0.859
+5,1,Logistic regression,same,1-3-5-6-8,-,0.8865,0.89
+5,2,Logistic regression,same,2-4-5-6-8,-,0.8773,0.8888
+5,3,Logistic regression,same,1-3-5-6-8,-,0.8875,0.8843
+5,4,Logistic regression,same,1-3-5-6-8,-,0.886,0.8892
+5,0,Lookup (CV),own,1-3-5-6-8,-,0.8747,0.8611
+5,1,Lookup (CV),own,1-4-5-6-8,-,0.8671,0.8713
+5,2,Lookup (CV),own,2-4-5-7-9,-,0.8699,0.8835
+5,3,Lookup (CV),own,2-4-5-7-9,-,0.882,0.8511
+5,4,Lookup (CV),own,2-4-5-7-9,-,0.8686,0.8795
+5,0,Lookup (CV),same,1-4-5-6-8,-,0.874,0.8526
+5,1,Lookup (CV),same,1-3-5-6-8,-,0.866,0.8806
+5,2,Lookup (CV),same,2-4-5-6-8,-,0.8532,0.8766
+5,3,Lookup (CV),same,1-3-5-6-8,-,0.8683,0.823
+5,4,Lookup (CV),same,1-3-5-6-8,-,0.8607,0.873
+5,0,"CART (own, tuned)",own,1-3-5-6-8,"depth=None,leaf=5",0.8772,0.8602
+5,1,"CART (own, tuned)",own,1-4-5-6-8,"depth=None,leaf=5",0.8679,0.8708
+5,2,"CART (own, tuned)",own,2-4-5-7-9,"depth=None,leaf=5",0.8705,0.8834
+5,3,"CART (own, tuned)",own,2-4-5-7-9,"depth=None,leaf=1",0.8819,0.851
+5,4,"CART (own, tuned)",own,2-3-5-7-9,"depth=None,leaf=5",0.8694,0.8634
+5,0,"CART (own, tuned)",same,1-4-5-6-8,"depth=None,leaf=5",0.8768,0.8531
+5,1,"CART (own, tuned)",same,1-3-5-6-8,"depth=None,leaf=5",0.8671,0.8809
+5,2,"CART (own, tuned)",same,2-4-5-6-8,"depth=None,leaf=5",0.8539,0.8761
+5,3,"CART (own, tuned)",same,1-3-5-6-8,"depth=None,leaf=5",0.8691,0.8227
+5,4,"CART (own, tuned)",same,1-3-5-6-8,"depth=8,leaf=1",0.8675,0.8734
+5,0,"Forest (own, tuned)",own,1-4-5-6-8,"leaf=5,mf=sqrt,B=100",0.8792,0.8562
+5,1,"Forest (own, tuned)",own,1-4-5-6-8,"leaf=25,mf=sqrt,B=100",0.8732,0.8706
+5,2,"Forest (own, tuned)",own,2-4-5-7-9,"leaf=5,mf=all,B=100",0.872,0.8862
+5,3,"Forest (own, tuned)",own,2-3-5-7-9,"leaf=25,mf=all,B=100",0.8843,0.8461
+5,4,"Forest (own, tuned)",own,2-3-5-6-7,"leaf=5,mf=sqrt,B=100",0.874,0.8608
+5,0,"Forest (own, tuned)",same,1-4-5-6-8,"leaf=5,mf=sqrt,B=100",0.8792,0.8562
+5,1,"Forest (own, tuned)",same,1-3-5-6-8,"leaf=25,mf=sqrt,B=100",0.876,0.8863
+5,2,"Forest (own, tuned)",same,2-4-5-6-8,"leaf=25,mf=all,B=100",0.8586,0.8779
+5,3,"Forest (own, tuned)",same,1-3-5-6-8,"leaf=5,mf=sqrt,B=100",0.8767,0.8776
+5,4,"Forest (own, tuned)",same,1-3-5-6-8,"leaf=25,mf=sqrt,B=100",0.8795,0.8771
+6,0,Scaled partial sum,own,1-2-3-5-6-8,"cut<=6,<=13",0.9093,0.8972
+6,1,Scaled partial sum,own,1-2-3-5-6-8,"cut<=6,<=13",0.9063,0.9108
+6,2,Scaled partial sum,own,1-2-3-5-6-8,"cut<=6,<=13",0.9073,0.9068
+6,3,Scaled partial sum,own,1-3-5-6-7-9,"cut<=6,<=12",0.9087,0.8911
+6,4,Scaled partial sum,own,1-2-3-5-6-8,"cut<=6,<=13",0.9062,0.9123
+6,0,Scaled partial sum,same,1-2-3-5-6-8,"cut<=6,<=13",0.9093,0.8972
+6,1,Scaled partial sum,same,1-2-3-5-6-8,"cut<=6,<=13",0.9063,0.9108
+6,2,Scaled partial sum,same,1-2-3-5-6-8,"cut<=6,<=13",0.9073,0.9068
+6,3,Scaled partial sum,same,1-3-5-6-7-9,"cut<=6,<=12",0.9087,0.8911
+6,4,Scaled partial sum,same,1-2-3-5-6-8,"cut<=6,<=13",0.9062,0.9123
+6,0,Logistic regression,own,2-4-5-6-7-8,-,0.9085,0.8917
+6,1,Logistic regression,own,2-4-5-7-8-9,-,0.9064,0.9018
+6,2,Logistic regression,own,2-3-5-6-7-8,-,0.9074,0.9019
+6,3,Logistic regression,own,1-3-5-6-7-9,-,0.9109,0.891
+6,4,Logistic regression,own,2-3-5-7-8-9,-,0.9064,0.8986
+6,0,Logistic regression,same,1-2-3-5-6-8,-,0.9084,0.8946
+6,1,Logistic regression,same,1-2-3-5-6-8,-,0.9042,0.9121
+6,2,Logistic regression,same,1-2-3-5-6-8,-,0.907,0.9091
+6,3,Logistic regression,same,1-3-5-6-7-9,-,0.9109,0.891
+6,4,Logistic regression,same,1-2-3-5-6-8,-,0.9058,0.9112
+6,0,Lookup (CV),own,1-2-3-5-6-8,-,0.8793,0.8701
+6,1,Lookup (CV),own,2-4-5-6-7-8,-,0.8738,0.8859
+6,2,Lookup (CV),own,2-3-5-6-7-9,-,0.877,0.8735
+6,3,Lookup (CV),own,2-3-4-5-7-9,-,0.8823,0.8522
+6,4,Lookup (CV),own,2-3-4-5-7-9,-,0.8761,0.8852
+6,0,Lookup (CV),same,1-2-3-5-6-8,-,0.8793,0.8701
+6,1,Lookup (CV),same,1-2-3-5-6-8,-,0.8696,0.8943
+6,2,Lookup (CV),same,1-2-3-5-6-8,-,0.8739,0.8863
+6,3,Lookup (CV),same,1-3-5-6-7-9,-,0.881,0.8622
+6,4,Lookup (CV),same,1-2-3-5-6-8,-,0.8746,0.8874
+6,0,"CART (own, tuned)",own,2-3-4-5-6-8,"depth=None,leaf=5",0.8879,0.8614
+6,1,"CART (own, tuned)",own,1-2-4-5-7-9,"depth=None,leaf=5",0.8742,0.877
+6,2,"CART (own, tuned)",own,2-3-4-5-6-8,"depth=None,leaf=5",0.8831,0.8874
+6,3,"CART (own, tuned)",own,2-3-4-5-7-9,"depth=None,leaf=5",0.8875,0.8572
+6,4,"CART (own, tuned)",own,1-2-3-5-6-8,"depth=None,leaf=5",0.8826,0.8885
+6,0,"CART (own, tuned)",same,1-2-3-5-6-8,"depth=None,leaf=5",0.8828,0.8719
+6,1,"CART (own, tuned)",same,1-2-3-5-6-8,"depth=None,leaf=1",0.8715,0.8951
+6,2,"CART (own, tuned)",same,1-2-3-5-6-8,"depth=None,leaf=5",0.8779,0.888
+6,3,"CART (own, tuned)",same,1-3-5-6-7-9,"depth=None,leaf=5",0.886,0.86
+6,4,"CART (own, tuned)",same,1-2-3-5-6-8,"depth=None,leaf=5",0.8826,0.8885
+6,0,"Forest (own, tuned)",own,2-3-4-5-6-8,"leaf=25,mf=sqrt,B=100",0.8967,0.8732
+6,1,"Forest (own, tuned)",own,1-2-4-5-7-9,"leaf=5,mf=sqrt,B=100",0.8822,0.8791
+6,2,"Forest (own, tuned)",own,2-4-5-6-7-8,"leaf=25,mf=sqrt,B=100",0.8946,0.8946
+6,3,"Forest (own, tuned)",own,1-2-3-5-7-9,"leaf=5,mf=sqrt,B=100",0.8924,0.8619
+6,4,"Forest (own, tuned)",own,2-3-4-5-7-9,"leaf=25,mf=sqrt,B=100",0.8902,0.8922
+6,0,"Forest (own, tuned)",same,1-2-3-5-6-8,"leaf=25,mf=sqrt,B=100",0.8932,0.8862
+6,1,"Forest (own, tuned)",same,1-2-3-5-6-8,"leaf=25,mf=sqrt,B=100",0.8858,0.9047
+6,2,"Forest (own, tuned)",same,1-2-3-5-6-8,"leaf=25,mf=sqrt,B=100",0.8939,0.9022
+6,3,"Forest (own, tuned)",same,1-3-5-6-7-9,"leaf=25,mf=sqrt,B=100",0.8931,0.8739
+6,4,"Forest (own, tuned)",same,1-2-3-5-6-8,"leaf=5,mf=sqrt,B=100",0.8947,0.8995
+7,0,Scaled partial sum,own,1-3-4-5-6-7-9,"cut<=7,<=15",0.9285,0.9223
+7,1,Scaled partial sum,own,1-2-3-4-5-6-8,"cut<=8,<=16",0.9251,0.9272
+7,2,Scaled partial sum,own,2-3-4-5-6-7-8,"cut<=8,<=16",0.9263,0.9178
+7,3,Scaled partial sum,own,1-3-4-5-6-7-9,"cut<=7,<=15",0.9313,0.912
+7,4,Scaled partial sum,own,1-3-5-6-7-8-9,"cut<=6,<=14",0.9276,0.9237
+7,0,Scaled partial sum,same,1-3-4-5-6-7-9,"cut<=7,<=15",0.9285,0.9223
+7,1,Scaled partial sum,same,1-2-3-4-5-6-8,"cut<=8,<=16",0.9251,0.9272
+7,2,Scaled partial sum,same,2-3-4-5-6-7-8,"cut<=8,<=16",0.9263,0.9178
+7,3,Scaled partial sum,same,1-3-4-5-6-7-9,"cut<=7,<=15",0.9313,0.912
+7,4,Scaled partial sum,same,1-3-5-6-7-8-9,"cut<=6,<=14",0.9276,0.9237
+7,0,Logistic regression,own,1-3-5-6-7-8-9,-,0.9342,0.9277
+7,1,Logistic regression,own,1-3-5-6-7-8-9,-,0.9303,0.9378
+7,2,Logistic regression,own,1-3-5-6-7-8-9,-,0.9283,0.9383
+7,3,Logistic regression,own,1-3-5-6-7-8-9,-,0.9337,0.9259
+7,4,Logistic regression,own,1-3-5-6-7-8-9,-,0.9318,0.931
+7,0,Logistic regression,same,1-3-4-5-6-7-9,-,0.9306,0.9219
+7,1,Logistic regression,same,1-2-3-4-5-6-8,-,0.9227,0.9228
+7,2,Logistic regression,same,2-3-4-5-6-7-8,-,0.9278,0.926
+7,3,Logistic regression,same,1-3-4-5-6-7-9,-,0.9324,0.9138
+7,4,Logistic regression,same,1-3-5-6-7-8-9,-,0.9318,0.931
+7,0,Lookup (CV),own,1-2-4-5-6-7-9,-,0.861,0.8658
+7,1,Lookup (CV),own,1-2-4-5-6-7-8,-,0.8614,0.8643
+7,2,Lookup (CV),own,1-3-4-5-6-8-9,-,0.8588,0.8893
+7,3,Lookup (CV),own,2-3-4-5-6-7-9,-,0.8658,0.8542
+7,4,Lookup (CV),own,2-3-4-5-7-8-9,-,0.8589,0.8656
+7,0,Lookup (CV),same,1-3-4-5-6-7-9,-,0.8516,0.8661
+7,1,Lookup (CV),same,1-2-3-4-5-6-8,-,0.8432,0.8791
+7,2,Lookup (CV),same,2-3-4-5-6-7-8,-,0.7829,0.8686
+7,3,Lookup (CV),same,1-3-4-5-6-7-9,-,0.8538,0.8586
+7,4,Lookup (CV),same,1-3-5-6-7-8-9,-,0.8118,0.8552
+7,0,"CART (own, tuned)",own,1-3-4-5-6-8-9,"depth=None,leaf=5",0.8878,0.8706
+7,1,"CART (own, tuned)",own,1-2-4-5-6-7-8,"depth=None,leaf=5",0.8872,0.8849
+7,2,"CART (own, tuned)",own,2-3-4-5-6-7-9,"depth=None,leaf=5",0.8832,0.8959
+7,3,"CART (own, tuned)",own,2-3-4-5-6-7-8,"depth=None,leaf=5",0.8885,0.8291
+7,4,"CART (own, tuned)",own,2-3-4-5-7-8-9,"depth=None,leaf=5",0.887,0.8803
+7,0,"CART (own, tuned)",same,1-3-4-5-6-7-9,"depth=None,leaf=1",0.8901,0.8835
+7,1,"CART (own, tuned)",same,1-2-3-4-5-6-8,"depth=None,leaf=5",0.8807,0.8964
+7,2,"CART (own, tuned)",same,2-3-4-5-6-7-8,"depth=None,leaf=25",0.8759,0.8746
+7,3,"CART (own, tuned)",same,1-3-4-5-6-7-9,"depth=None,leaf=1",0.8922,0.8733
+7,4,"CART (own, tuned)",same,1-3-5-6-7-8-9,"depth=None,leaf=5",0.8692,0.8807
+7,0,"Forest (own, tuned)",own,1-3-5-6-7-8-9,"leaf=25,mf=sqrt,B=100",0.9076,0.9072
+7,1,"Forest (own, tuned)",own,1-2-4-5-6-7-8,"leaf=5,mf=sqrt,B=100",0.9042,0.8971
+7,2,"Forest (own, tuned)",own,2-3-4-5-6-7-9,"leaf=25,mf=sqrt,B=100",0.9034,0.9104
+7,3,"Forest (own, tuned)",own,2-3-4-5-6-7-8,"leaf=5,mf=sqrt,B=100",0.9095,0.8478
+7,4,"Forest (own, tuned)",own,2-3-4-5-7-8-9,"leaf=5,mf=sqrt,B=100",0.9043,0.8999
+7,0,"Forest (own, tuned)",same,1-3-4-5-6-7-9,"leaf=5,mf=sqrt,B=100",0.9032,0.903
+7,1,"Forest (own, tuned)",same,1-2-3-4-5-6-8,"leaf=25,mf=sqrt,B=100",0.8967,0.9112
+7,2,"Forest (own, tuned)",same,2-3-4-5-6-7-8,"leaf=25,mf=sqrt,B=100",0.903,0.9077
+7,3,"Forest (own, tuned)",same,1-3-4-5-6-7-9,"leaf=25,mf=sqrt,B=100",0.9096,0.898
+7,4,"Forest (own, tuned)",same,1-3-5-6-7-8-9,"leaf=25,mf=sqrt,B=100",0.8949,0.9032
+8,0,Scaled partial sum,own,1-3-4-5-6-7-8-9,"cut<=8,<=16",0.9592,0.9486
+8,1,Scaled partial sum,own,1-2-3-5-6-7-8-9,"cut<=8,<=16",0.9568,0.9595
+8,2,Scaled partial sum,own,1-3-4-5-6-7-8-9,"cut<=8,<=16",0.9567,0.9594
+8,3,Scaled partial sum,own,1-3-4-5-6-7-8-9,"cut<=8,<=16",0.9572,0.9576
+8,4,Scaled partial sum,own,1-2-3-5-6-7-8-9,"cut<=8,<=16",0.96,0.9551
+8,0,Scaled partial sum,same,1-3-4-5-6-7-8-9,"cut<=8,<=16",0.9592,0.9486
+8,1,Scaled partial sum,same,1-2-3-5-6-7-8-9,"cut<=8,<=16",0.9568,0.9595
+8,2,Scaled partial sum,same,1-3-4-5-6-7-8-9,"cut<=8,<=16",0.9567,0.9594
+8,3,Scaled partial sum,same,1-3-4-5-6-7-8-9,"cut<=8,<=16",0.9572,0.9576
+8,4,Scaled partial sum,same,1-2-3-5-6-7-8-9,"cut<=8,<=16",0.96,0.9551
+8,0,Logistic regression,own,1-3-4-5-6-7-8-9,-,0.962,0.9568
+8,1,Logistic regression,own,1-3-4-5-6-7-8-9,-,0.9602,0.9678
+8,2,Logistic regression,own,1-3-4-5-6-7-8-9,-,0.9601,0.964
+8,3,Logistic regression,own,1-3-4-5-6-7-8-9,-,0.9612,0.9597
+8,4,Logistic regression,own,1-3-4-5-6-7-8-9,-,0.9631,0.9568
+8,0,Logistic regression,same,1-3-4-5-6-7-8-9,-,0.962,0.9568
+8,1,Logistic regression,same,1-2-3-5-6-7-8-9,-,0.9575,0.9627
+8,2,Logistic regression,same,1-3-4-5-6-7-8-9,-,0.9601,0.964
+8,3,Logistic regression,same,1-3-4-5-6-7-8-9,-,0.9612,0.9597
+8,4,Logistic regression,same,1-2-3-5-6-7-8-9,-,0.9591,0.9572
+8,0,Lookup (CV),own,1-2-3-4-5-6-8-9,-,0.7597,0.8193
+8,1,Lookup (CV),own,1-2-3-4-6-7-8-9,-,0.7357,0.8528
+8,2,Lookup (CV),own,1-2-3-4-6-7-8-9,-,0.7553,0.8347
+8,3,Lookup (CV),own,1-2-3-4-5-6-8-9,-,0.7543,0.802
+8,4,Lookup (CV),own,1-2-3-4-5-6-8-9,-,0.7624,0.8048
+8,0,Lookup (CV),same,1-3-4-5-6-7-8-9,-,0.7216,0.7902
+8,1,Lookup (CV),same,1-2-3-5-6-7-8-9,-,0.6452,0.7781
+8,2,Lookup (CV),same,1-3-4-5-6-7-8-9,-,0.7136,0.772
+8,3,Lookup (CV),same,1-3-4-5-6-7-8-9,-,0.7013,0.766
+8,4,Lookup (CV),same,1-2-3-5-6-7-8-9,-,0.6958,0.7486
+8,0,"CART (own, tuned)",own,1-3-4-5-6-7-8-9,"depth=None,leaf=1",0.8968,0.8833
+8,1,"CART (own, tuned)",own,1-3-4-5-6-7-8-9,"depth=None,leaf=5",0.8956,0.8953
+8,2,"CART (own, tuned)",own,1-3-4-5-6-7-8-9,"depth=None,leaf=5",0.8953,0.8919
+8,3,"CART (own, tuned)",own,2-3-4-5-6-7-8-9,"depth=None,leaf=5",0.8998,0.8886
+8,4,"CART (own, tuned)",own,1-2-3-4-5-6-7-8,"depth=None,leaf=5",0.8947,0.8957
+8,0,"CART (own, tuned)",same,1-3-4-5-6-7-8-9,"depth=None,leaf=1",0.8968,0.8833
+8,1,"CART (own, tuned)",same,1-2-3-5-6-7-8-9,"depth=None,leaf=5",0.8858,0.9007
+8,2,"CART (own, tuned)",same,1-3-4-5-6-7-8-9,"depth=None,leaf=5",0.8953,0.8919
+8,3,"CART (own, tuned)",same,1-3-4-5-6-7-8-9,"depth=None,leaf=5",0.8943,0.877
+8,4,"CART (own, tuned)",same,1-2-3-5-6-7-8-9,"depth=None,leaf=1",0.8912,0.8677
+8,0,"Forest (own, tuned)",own,1-2-3-4-5-6-8-9,"leaf=25,mf=sqrt,B=100",0.9147,0.9027
+8,1,"Forest (own, tuned)",own,1-3-4-5-6-7-8-9,"leaf=5,mf=sqrt,B=100",0.9258,0.923
+8,2,"Forest (own, tuned)",own,1-3-4-5-6-7-8-9,"leaf=5,mf=sqrt,B=100",0.9252,0.925
+8,3,"Forest (own, tuned)",own,2-3-4-5-6-7-8-9,"leaf=25,mf=sqrt,B=100",0.9232,0.9185
+8,4,"Forest (own, tuned)",own,1-2-3-4-5-7-8-9,"leaf=25,mf=sqrt,B=100",0.9145,0.9155
+8,0,"Forest (own, tuned)",same,1-3-4-5-6-7-8-9,"leaf=5,mf=sqrt,B=100",0.9274,0.9223
+8,1,"Forest (own, tuned)",same,1-2-3-5-6-7-8-9,"leaf=5,mf=sqrt,B=100",0.9206,0.9313
+8,2,"Forest (own, tuned)",same,1-3-4-5-6-7-8-9,"leaf=5,mf=sqrt,B=100",0.9252,0.925
+8,3,"Forest (own, tuned)",same,1-3-4-5-6-7-8-9,"leaf=5,mf=sqrt,B=100",0.9263,0.9024
+8,4,"Forest (own, tuned)",same,1-2-3-5-6-7-8-9,"leaf=25,mf=sqrt,B=100",0.9214,0.9213
+9,0,Scaled partial sum,own,1-2-3-4-5-6-7-8-9,"cut<=9,<=19",1.0,1.0
+9,1,Scaled partial sum,own,1-2-3-4-5-6-7-8-9,"cut<=9,<=19",1.0,1.0
+9,2,Scaled partial sum,own,1-2-3-4-5-6-7-8-9,"cut<=9,<=19",1.0,1.0
+9,3,Scaled partial sum,own,1-2-3-4-5-6-7-8-9,"cut<=9,<=19",1.0,1.0
+9,4,Scaled partial sum,own,1-2-3-4-5-6-7-8-9,"cut<=9,<=19",1.0,1.0
+9,0,Scaled partial sum,same,1-2-3-4-5-6-7-8-9,"cut<=9,<=19",1.0,1.0
+9,1,Scaled partial sum,same,1-2-3-4-5-6-7-8-9,"cut<=9,<=19",1.0,1.0
+9,2,Scaled partial sum,same,1-2-3-4-5-6-7-8-9,"cut<=9,<=19",1.0,1.0
+9,3,Scaled partial sum,same,1-2-3-4-5-6-7-8-9,"cut<=9,<=19",1.0,1.0
+9,4,Scaled partial sum,same,1-2-3-4-5-6-7-8-9,"cut<=9,<=19",1.0,1.0
+9,0,Logistic regression,own,1-2-3-4-5-6-7-8-9,-,1.0,1.0
+9,1,Logistic regression,own,1-2-3-4-5-6-7-8-9,-,1.0,1.0
+9,2,Logistic regression,own,1-2-3-4-5-6-7-8-9,-,1.0,1.0
+9,3,Logistic regression,own,1-2-3-4-5-6-7-8-9,-,1.0,1.0
+9,4,Logistic regression,own,1-2-3-4-5-6-7-8-9,-,1.0,1.0
+9,0,Logistic regression,same,1-2-3-4-5-6-7-8-9,-,1.0,1.0
+9,1,Logistic regression,same,1-2-3-4-5-6-7-8-9,-,1.0,1.0
+9,2,Logistic regression,same,1-2-3-4-5-6-7-8-9,-,1.0,1.0
+9,3,Logistic regression,same,1-2-3-4-5-6-7-8-9,-,1.0,1.0
+9,4,Logistic regression,same,1-2-3-4-5-6-7-8-9,-,1.0,1.0
+9,0,Lookup (CV),own,1-2-3-4-5-6-7-8-9,-,0.187,0.2067
+9,1,Lookup (CV),own,1-2-3-4-5-6-7-8-9,-,0.1943,0.1779
+9,2,Lookup (CV),own,1-2-3-4-5-6-7-8-9,-,0.1912,0.189
+9,3,Lookup (CV),own,1-2-3-4-5-6-7-8-9,-,0.1903,0.1925
+9,4,Lookup (CV),own,1-2-3-4-5-6-7-8-9,-,0.1911,0.1895
+9,0,Lookup (CV),same,1-2-3-4-5-6-7-8-9,-,0.187,0.2067
+9,1,Lookup (CV),same,1-2-3-4-5-6-7-8-9,-,0.1943,0.1779
+9,2,Lookup (CV),same,1-2-3-4-5-6-7-8-9,-,0.1912,0.189
+9,3,Lookup (CV),same,1-2-3-4-5-6-7-8-9,-,0.1903,0.1925
+9,4,Lookup (CV),same,1-2-3-4-5-6-7-8-9,-,0.1911,0.1895
+9,0,"CART (own, tuned)",own,1-2-3-4-5-6-7-8-9,"depth=None,leaf=1",0.9086,0.9003
+9,1,"CART (own, tuned)",own,1-2-3-4-5-6-7-8-9,"depth=None,leaf=1",0.9095,0.8987
+9,2,"CART (own, tuned)",own,1-2-3-4-5-6-7-8-9,"depth=None,leaf=1",0.9056,0.911
+9,3,"CART (own, tuned)",own,1-2-3-4-5-6-7-8-9,"depth=None,leaf=1",0.911,0.8995
+9,4,"CART (own, tuned)",own,1-2-3-4-5-6-7-8-9,"depth=None,leaf=1",0.9031,0.9072
+9,0,"CART (own, tuned)",same,1-2-3-4-5-6-7-8-9,"depth=None,leaf=1",0.9086,0.9003
+9,1,"CART (own, tuned)",same,1-2-3-4-5-6-7-8-9,"depth=None,leaf=1",0.9095,0.8987
+9,2,"CART (own, tuned)",same,1-2-3-4-5-6-7-8-9,"depth=None,leaf=1",0.9056,0.911
+9,3,"CART (own, tuned)",same,1-2-3-4-5-6-7-8-9,"depth=None,leaf=1",0.911,0.8995
+9,4,"CART (own, tuned)",same,1-2-3-4-5-6-7-8-9,"depth=None,leaf=1",0.9031,0.9072
+9,0,"Forest (own, tuned)",own,1-2-3-4-5-6-7-8-9,"leaf=5,mf=sqrt,B=100",0.9429,0.953
+9,1,"Forest (own, tuned)",own,1-2-3-4-5-6-7-8-9,"leaf=25,mf=sqrt,B=100",0.9463,0.9347
+9,2,"Forest (own, tuned)",own,1-2-3-4-5-6-7-8-9,"leaf=5,mf=sqrt,B=100",0.9415,0.9533
+9,3,"Forest (own, tuned)",own,1-2-3-4-5-6-7-8-9,"leaf=5,mf=sqrt,B=100",0.944,0.9418
+9,4,"Forest (own, tuned)",own,1-2-3-4-5-6-7-8-9,"leaf=5,mf=sqrt,B=100",0.9442,0.9408
+9,0,"Forest (own, tuned)",same,1-2-3-4-5-6-7-8-9,"leaf=5,mf=sqrt,B=100",0.9429,0.953
+9,1,"Forest (own, tuned)",same,1-2-3-4-5-6-7-8-9,"leaf=25,mf=sqrt,B=100",0.9463,0.9347
+9,2,"Forest (own, tuned)",same,1-2-3-4-5-6-7-8-9,"leaf=5,mf=sqrt,B=100",0.9415,0.9533
+9,3,"Forest (own, tuned)",same,1-2-3-4-5-6-7-8-9,"leaf=5,mf=sqrt,B=100",0.944,0.9418
+9,4,"Forest (own, tuned)",same,1-2-3-4-5-6-7-8-9,"leaf=5,mf=sqrt,B=100",0.9442,0.9408

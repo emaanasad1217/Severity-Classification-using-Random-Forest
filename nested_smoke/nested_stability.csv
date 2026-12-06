@@ -1,0 +1,91 @@
+model,mode,k,modal_items,folds_choosing_modal,mean_pairwise_jaccard
+"CART (own, tuned)",own,1,6,3,0.4
+"CART (own, tuned)",own,2,4-6,5,1.0
+"CART (own, tuned)",own,3,2-4-7,3,0.51
+"CART (own, tuned)",own,4,2-5-7-9,2,0.4971
+"CART (own, tuned)",own,5,1-4-5-6-8,2,0.3984
+"CART (own, tuned)",own,6,2-3-4-5-6-8,1,0.5357
+"CART (own, tuned)",own,7,1-3-5-6-7-8-9,1,0.6333
+"CART (own, tuned)",own,8,1-3-4-5-6-7-8-9,2,0.8
+"CART (own, tuned)",own,9,1-2-3-4-5-6-7-8-9,5,1.0
+"CART (own, tuned)",same,1,2,3,0.4
+"CART (own, tuned)",same,2,4-6,5,1.0
+"CART (own, tuned)",same,3,2-4-7,4,0.68
+"CART (own, tuned)",same,4,1-5-6-7,2,0.56
+"CART (own, tuned)",same,5,1-3-5-6-8,3,0.6952
+"CART (own, tuned)",same,6,1-2-3-5-6-8,4,0.8
+"CART (own, tuned)",same,7,1-3-4-5-6-7-9,2,0.6583
+"CART (own, tuned)",same,8,1-3-4-5-6-7-8-9,3,0.8667
+"CART (own, tuned)",same,9,1-2-3-4-5-6-7-8-9,5,1.0
+"Forest (own, tuned)",own,1,6,3,0.4
+"Forest (own, tuned)",own,2,4-6,5,1.0
+"Forest (own, tuned)",own,3,2-4-7,3,0.51
+"Forest (own, tuned)",own,4,2-5-7-9,2,0.4971
+"Forest (own, tuned)",own,5,1-4-5-6-8,2,0.3984
+"Forest (own, tuned)",own,6,2-3-4-5-6-8,1,0.5357
+"Forest (own, tuned)",own,7,1-3-5-6-7-8-9,1,0.6333
+"Forest (own, tuned)",own,8,1-3-4-5-6-7-8-9,2,0.8
+"Forest (own, tuned)",own,9,1-2-3-4-5-6-7-8-9,5,1.0
+"Forest (own, tuned)",same,1,2,3,0.4
+"Forest (own, tuned)",same,2,4-6,5,1.0
+"Forest (own, tuned)",same,3,2-4-7,4,0.68
+"Forest (own, tuned)",same,4,1-5-6-7,2,0.56
+"Forest (own, tuned)",same,5,1-3-5-6-8,3,0.6952
+"Forest (own, tuned)",same,6,1-2-3-5-6-8,4,0.8
+"Forest (own, tuned)",same,7,1-3-4-5-6-7-9,2,0.6583
+"Forest (own, tuned)",same,8,1-3-4-5-6-7-8-9,3,0.8667
+"Forest (own, tuned)",same,9,1-2-3-4-5-6-7-8-9,5,1.0
+Logistic regression,own,1,6,5,1.0
+Logistic regression,own,2,4-6,5,1.0
+Logistic regression,own,3,2-5-7,3,0.47
+Logistic regression,own,4,1-4-6-8,3,0.4
+Logistic regression,own,5,1-3-5-6-8,4,0.7
+Logistic regression,own,6,2-4-5-6-7-8,1,0.5524
+Logistic regression,own,7,1-3-5-6-7-8-9,5,1.0
+Logistic regression,own,8,1-3-4-5-6-7-8-9,5,1.0
+Logistic regression,own,9,1-2-3-4-5-6-7-8-9,5,1.0
+Logistic regression,same,1,2,3,0.4
+Logistic regression,same,2,4-6,5,1.0
+Logistic regression,same,3,2-4-7,4,0.68
+Logistic regression,same,4,1-5-6-7,2,0.56
+Logistic regression,same,5,1-3-5-6-8,3,0.6952
+Logistic regression,same,6,1-2-3-5-6-8,4,0.8
+Logistic regression,same,7,1-3-4-5-6-7-9,2,0.6583
+Logistic regression,same,8,1-3-4-5-6-7-8-9,3,0.8667
+Logistic regression,same,9,1-2-3-4-5-6-7-8-9,5,1.0
+Lookup (CV),own,1,6,3,0.4
+Lookup (CV),own,2,4-6,5,1.0
+Lookup (CV),own,3,2-4-7,3,0.51
+Lookup (CV),own,4,2-5-7-9,3,0.5562
+Lookup (CV),own,5,2-4-5-7-9,3,0.475
+Lookup (CV),own,6,2-3-4-5-7-9,2,0.5595
+Lookup (CV),own,7,1-2-4-5-6-7-9,1,0.6139
+Lookup (CV),own,8,1-2-3-4-5-6-8-9,3,0.8667
+Lookup (CV),own,9,1-2-3-4-5-6-7-8-9,5,1.0
+Lookup (CV),same,1,2,3,0.4
+Lookup (CV),same,2,4-6,5,1.0
+Lookup (CV),same,3,2-4-7,4,0.68
+Lookup (CV),same,4,1-5-6-7,2,0.56
+Lookup (CV),same,5,1-3-5-6-8,3,0.6952
+Lookup (CV),same,6,1-2-3-5-6-8,4,0.8
+Lookup (CV),same,7,1-3-4-5-6-7-9,2,0.6583
+Lookup (CV),same,8,1-3-4-5-6-7-8-9,3,0.8667
+Lookup (CV),same,9,1-2-3-4-5-6-7-8-9,5,1.0
+Scaled partial sum,own,1,2,3,0.4
+Scaled partial sum,own,2,4-6,5,1.0
+Scaled partial sum,own,3,2-4-7,4,0.68
+Scaled partial sum,own,4,1-5-6-7,2,0.56
+Scaled partial sum,own,5,1-3-5-6-8,3,0.6952
+Scaled partial sum,own,6,1-2-3-5-6-8,4,0.8
+Scaled partial sum,own,7,1-3-4-5-6-7-9,2,0.6583
+Scaled partial sum,own,8,1-3-4-5-6-7-8-9,3,0.8667
+Scaled partial sum,own,9,1-2-3-4-5-6-7-8-9,5,1.0
+Scaled partial sum,same,1,2,3,0.4
+Scaled partial sum,same,2,4-6,5,1.0
+Scaled partial sum,same,3,2-4-7,4,0.68
+Scaled partial sum,same,4,1-5-6-7,2,0.56
+Scaled partial sum,same,5,1-3-5-6-8,3,0.6952
+Scaled partial sum,same,6,1-2-3-5-6-8,4,0.8
+Scaled partial sum,same,7,1-3-4-5-6-7-9,2,0.6583
+Scaled partial sum,same,8,1-3-4-5-6-7-8-9,3,0.8667
+Scaled partial sum,same,9,1-2-3-4-5-6-7-8-9,5,1.0

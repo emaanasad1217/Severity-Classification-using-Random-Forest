@@ -1,0 +1,847 @@
+model,mode,k,true,pred,n,row_pct
+Majority,ref,0,minimal/mild,minimal/mild,0.0,0.0
+Majority,ref,0,minimal/mild,moderate,13754.0,100.0
+Majority,ref,0,minimal/mild,severe,0.0,0.0
+Majority,ref,0,moderate,minimal/mild,0.0,0.0
+Majority,ref,0,moderate,moderate,16507.0,100.0
+Majority,ref,0,moderate,severe,0.0,0.0
+Majority,ref,0,severe,minimal/mild,0.0,0.0
+Majority,ref,0,severe,moderate,10927.0,100.0
+Majority,ref,0,severe,severe,0.0,0.0
+"PHQ-2 (items 1,2, tuned cutoffs)",ref,2,minimal/mild,minimal/mild,12520.0,91.0281
+"PHQ-2 (items 1,2, tuned cutoffs)",ref,2,minimal/mild,moderate,1219.0,8.8629
+"PHQ-2 (items 1,2, tuned cutoffs)",ref,2,minimal/mild,severe,15.0,0.1091
+"PHQ-2 (items 1,2, tuned cutoffs)",ref,2,moderate,minimal/mild,4858.0,29.4299
+"PHQ-2 (items 1,2, tuned cutoffs)",ref,2,moderate,moderate,9182.0,55.6249
+"PHQ-2 (items 1,2, tuned cutoffs)",ref,2,moderate,severe,2467.0,14.9452
+"PHQ-2 (items 1,2, tuned cutoffs)",ref,2,severe,minimal/mild,131.0,1.1989
+"PHQ-2 (items 1,2, tuned cutoffs)",ref,2,severe,moderate,3310.0,30.2919
+"PHQ-2 (items 1,2, tuned cutoffs)",ref,2,severe,severe,7486.0,68.5092
+"Faro rule (items 2,4,8, frozen)",ref,3,minimal/mild,minimal/mild,11056.0,80.3839
+"Faro rule (items 2,4,8, frozen)",ref,3,minimal/mild,moderate,2679.0,19.478
+"Faro rule (items 2,4,8, frozen)",ref,3,minimal/mild,severe,19.0,0.1381
+"Faro rule (items 2,4,8, frozen)",ref,3,moderate,minimal/mild,2148.0,13.0127
+"Faro rule (items 2,4,8, frozen)",ref,3,moderate,moderate,12283.0,74.4109
+"Faro rule (items 2,4,8, frozen)",ref,3,moderate,severe,2076.0,12.5765
+"Faro rule (items 2,4,8, frozen)",ref,3,severe,minimal/mild,12.0,0.1098
+"Faro rule (items 2,4,8, frozen)",ref,3,severe,moderate,3615.0,33.0832
+"Faro rule (items 2,4,8, frozen)",ref,3,severe,severe,7300.0,66.807
+"Faro-style tree (own CART, depth 2, items 2,4,8)",ref,3,minimal/mild,minimal/mild,10448.0,75.9634
+"Faro-style tree (own CART, depth 2, items 2,4,8)",ref,3,minimal/mild,moderate,3278.0,23.8331
+"Faro-style tree (own CART, depth 2, items 2,4,8)",ref,3,minimal/mild,severe,28.0,0.2036
+"Faro-style tree (own CART, depth 2, items 2,4,8)",ref,3,moderate,minimal/mild,2019.0,12.2312
+"Faro-style tree (own CART, depth 2, items 2,4,8)",ref,3,moderate,moderate,10738.0,65.0512
+"Faro-style tree (own CART, depth 2, items 2,4,8)",ref,3,moderate,severe,3750.0,22.7176
+"Faro-style tree (own CART, depth 2, items 2,4,8)",ref,3,severe,minimal/mild,10.0,0.0915
+"Faro-style tree (own CART, depth 2, items 2,4,8)",ref,3,severe,moderate,1887.0,17.2691
+"Faro-style tree (own CART, depth 2, items 2,4,8)",ref,3,severe,severe,9030.0,82.6393
+Scaled partial sum,own,1,minimal/mild,minimal/mild,6868.0,49.9346
+Scaled partial sum,own,1,minimal/mild,moderate,6719.0,48.8512
+Scaled partial sum,own,1,minimal/mild,severe,167.0,1.2142
+Scaled partial sum,own,1,moderate,minimal/mild,1240.0,7.512
+Scaled partial sum,own,1,moderate,moderate,10348.0,62.6886
+Scaled partial sum,own,1,moderate,severe,4919.0,29.7995
+Scaled partial sum,own,1,severe,minimal/mild,46.0,0.421
+Scaled partial sum,own,1,severe,moderate,1657.0,15.1643
+Scaled partial sum,own,1,severe,severe,9224.0,84.4148
+Scaled partial sum,same,1,minimal/mild,minimal/mild,6868.0,49.9346
+Scaled partial sum,same,1,minimal/mild,moderate,6719.0,48.8512
+Scaled partial sum,same,1,minimal/mild,severe,167.0,1.2142
+Scaled partial sum,same,1,moderate,minimal/mild,1240.0,7.512
+Scaled partial sum,same,1,moderate,moderate,10348.0,62.6886
+Scaled partial sum,same,1,moderate,severe,4919.0,29.7995
+Scaled partial sum,same,1,severe,minimal/mild,46.0,0.421
+Scaled partial sum,same,1,severe,moderate,1657.0,15.1643
+Scaled partial sum,same,1,severe,severe,9224.0,84.4148
+Logistic regression,own,1,minimal/mild,minimal/mild,8459.0,61.5021
+Logistic regression,own,1,minimal/mild,moderate,5035.0,36.6075
+Logistic regression,own,1,minimal/mild,severe,260.0,1.8904
+Logistic regression,own,1,moderate,minimal/mild,2166.0,13.1217
+Logistic regression,own,1,moderate,moderate,9243.0,55.9944
+Logistic regression,own,1,moderate,severe,5098.0,30.8839
+Logistic regression,own,1,severe,minimal/mild,85.0,0.7779
+Logistic regression,own,1,severe,moderate,1807.0,16.537
+Logistic regression,own,1,severe,severe,9035.0,82.6851
+Logistic regression,same,1,minimal/mild,minimal/mild,10967.0,79.7368
+Logistic regression,same,1,minimal/mild,moderate,2620.0,19.049
+Logistic regression,same,1,minimal/mild,severe,167.0,1.2142
+Logistic regression,same,1,moderate,minimal/mild,5188.0,31.4291
+Logistic regression,same,1,moderate,moderate,6400.0,38.7714
+Logistic regression,same,1,moderate,severe,4919.0,29.7995
+Logistic regression,same,1,severe,minimal/mild,240.0,2.1964
+Logistic regression,same,1,severe,moderate,1463.0,13.3889
+Logistic regression,same,1,severe,severe,9224.0,84.4148
+Lookup (CV),own,1,minimal/mild,minimal/mild,8596.0,62.4982
+Lookup (CV),own,1,minimal/mild,moderate,4952.0,36.0041
+Lookup (CV),own,1,minimal/mild,severe,206.0,1.4977
+Lookup (CV),own,1,moderate,minimal/mild,2959.0,17.9257
+Lookup (CV),own,1,moderate,moderate,8509.0,51.5478
+Lookup (CV),own,1,moderate,severe,5039.0,30.5264
+Lookup (CV),own,1,severe,minimal/mild,161.0,1.4734
+Lookup (CV),own,1,severe,moderate,1664.0,15.2283
+Lookup (CV),own,1,severe,severe,9102.0,83.2983
+Lookup (CV),same,1,minimal/mild,minimal/mild,7988.0,58.0777
+Lookup (CV),same,1,minimal/mild,moderate,5599.0,40.7082
+Lookup (CV),same,1,minimal/mild,severe,167.0,1.2142
+Lookup (CV),same,1,moderate,minimal/mild,2641.0,15.9993
+Lookup (CV),same,1,moderate,moderate,8947.0,54.2012
+Lookup (CV),same,1,moderate,severe,4919.0,29.7995
+Lookup (CV),same,1,severe,minimal/mild,157.0,1.4368
+Lookup (CV),same,1,severe,moderate,1546.0,14.1484
+Lookup (CV),same,1,severe,severe,9224.0,84.4148
+"CART (own, tuned)",own,1,minimal/mild,minimal/mild,8596.0,62.4982
+"CART (own, tuned)",own,1,minimal/mild,moderate,4952.0,36.0041
+"CART (own, tuned)",own,1,minimal/mild,severe,206.0,1.4977
+"CART (own, tuned)",own,1,moderate,minimal/mild,2959.0,17.9257
+"CART (own, tuned)",own,1,moderate,moderate,8509.0,51.5478
+"CART (own, tuned)",own,1,moderate,severe,5039.0,30.5264
+"CART (own, tuned)",own,1,severe,minimal/mild,161.0,1.4734
+"CART (own, tuned)",own,1,severe,moderate,1664.0,15.2283
+"CART (own, tuned)",own,1,severe,severe,9102.0,83.2983
+"CART (own, tuned)",same,1,minimal/mild,minimal/mild,7988.0,58.0777
+"CART (own, tuned)",same,1,minimal/mild,moderate,5599.0,40.7082
+"CART (own, tuned)",same,1,minimal/mild,severe,167.0,1.2142
+"CART (own, tuned)",same,1,moderate,minimal/mild,2641.0,15.9993
+"CART (own, tuned)",same,1,moderate,moderate,8947.0,54.2012
+"CART (own, tuned)",same,1,moderate,severe,4919.0,29.7995
+"CART (own, tuned)",same,1,severe,minimal/mild,157.0,1.4368
+"CART (own, tuned)",same,1,severe,moderate,1546.0,14.1484
+"CART (own, tuned)",same,1,severe,severe,9224.0,84.4148
+"Forest (own, tuned)",own,1,minimal/mild,minimal/mild,7476.0,54.3551
+"Forest (own, tuned)",own,1,minimal/mild,moderate,6072.0,44.1472
+"Forest (own, tuned)",own,1,minimal/mild,severe,206.0,1.4977
+"Forest (own, tuned)",own,1,moderate,minimal/mild,1558.0,9.4384
+"Forest (own, tuned)",own,1,moderate,moderate,9910.0,60.0351
+"Forest (own, tuned)",own,1,moderate,severe,5039.0,30.5264
+"Forest (own, tuned)",own,1,severe,minimal/mild,50.0,0.4576
+"Forest (own, tuned)",own,1,severe,moderate,1775.0,16.2442
+"Forest (own, tuned)",own,1,severe,severe,9102.0,83.2983
+"Forest (own, tuned)",same,1,minimal/mild,minimal/mild,6868.0,49.9346
+"Forest (own, tuned)",same,1,minimal/mild,moderate,6719.0,48.8512
+"Forest (own, tuned)",same,1,minimal/mild,severe,167.0,1.2142
+"Forest (own, tuned)",same,1,moderate,minimal/mild,1240.0,7.512
+"Forest (own, tuned)",same,1,moderate,moderate,10348.0,62.6886
+"Forest (own, tuned)",same,1,moderate,severe,4919.0,29.7995
+"Forest (own, tuned)",same,1,severe,minimal/mild,46.0,0.421
+"Forest (own, tuned)",same,1,severe,moderate,1657.0,15.1643
+"Forest (own, tuned)",same,1,severe,severe,9224.0,84.4148
+Scaled partial sum,own,2,minimal/mild,minimal/mild,11913.0,86.6148
+Scaled partial sum,own,2,minimal/mild,moderate,1821.0,13.2398
+Scaled partial sum,own,2,minimal/mild,severe,20.0,0.1454
+Scaled partial sum,own,2,moderate,minimal/mild,2325.0,14.0849
+Scaled partial sum,own,2,moderate,moderate,11501.0,69.6735
+Scaled partial sum,own,2,moderate,severe,2681.0,16.2416
+Scaled partial sum,own,2,severe,minimal/mild,14.0,0.1281
+Scaled partial sum,own,2,severe,moderate,2516.0,23.0255
+Scaled partial sum,own,2,severe,severe,8397.0,76.8463
+Scaled partial sum,same,2,minimal/mild,minimal/mild,11913.0,86.6148
+Scaled partial sum,same,2,minimal/mild,moderate,1821.0,13.2398
+Scaled partial sum,same,2,minimal/mild,severe,20.0,0.1454
+Scaled partial sum,same,2,moderate,minimal/mild,2325.0,14.0849
+Scaled partial sum,same,2,moderate,moderate,11501.0,69.6735
+Scaled partial sum,same,2,moderate,severe,2681.0,16.2416
+Scaled partial sum,same,2,severe,minimal/mild,14.0,0.1281
+Scaled partial sum,same,2,severe,moderate,2516.0,23.0255
+Scaled partial sum,same,2,severe,severe,8397.0,76.8463
+Logistic regression,own,2,minimal/mild,minimal/mild,11913.0,86.6148
+Logistic regression,own,2,minimal/mild,moderate,1821.0,13.2398
+Logistic regression,own,2,minimal/mild,severe,20.0,0.1454
+Logistic regression,own,2,moderate,minimal/mild,2325.0,14.0849
+Logistic regression,own,2,moderate,moderate,11501.0,69.6735
+Logistic regression,own,2,moderate,severe,2681.0,16.2416
+Logistic regression,own,2,severe,minimal/mild,14.0,0.1281
+Logistic regression,own,2,severe,moderate,2516.0,23.0255
+Logistic regression,own,2,severe,severe,8397.0,76.8463
+Logistic regression,same,2,minimal/mild,minimal/mild,11913.0,86.6148
+Logistic regression,same,2,minimal/mild,moderate,1821.0,13.2398
+Logistic regression,same,2,minimal/mild,severe,20.0,0.1454
+Logistic regression,same,2,moderate,minimal/mild,2325.0,14.0849
+Logistic regression,same,2,moderate,moderate,11501.0,69.6735
+Logistic regression,same,2,moderate,severe,2681.0,16.2416
+Logistic regression,same,2,severe,minimal/mild,14.0,0.1281
+Logistic regression,same,2,severe,moderate,2516.0,23.0255
+Logistic regression,same,2,severe,severe,8397.0,76.8463
+Lookup (CV),own,2,minimal/mild,minimal/mild,11913.0,86.6148
+Lookup (CV),own,2,minimal/mild,moderate,1821.0,13.2398
+Lookup (CV),own,2,minimal/mild,severe,20.0,0.1454
+Lookup (CV),own,2,moderate,minimal/mild,2325.0,14.0849
+Lookup (CV),own,2,moderate,moderate,11501.0,69.6735
+Lookup (CV),own,2,moderate,severe,2681.0,16.2416
+Lookup (CV),own,2,severe,minimal/mild,14.0,0.1281
+Lookup (CV),own,2,severe,moderate,2516.0,23.0255
+Lookup (CV),own,2,severe,severe,8397.0,76.8463
+Lookup (CV),same,2,minimal/mild,minimal/mild,11913.0,86.6148
+Lookup (CV),same,2,minimal/mild,moderate,1821.0,13.2398
+Lookup (CV),same,2,minimal/mild,severe,20.0,0.1454
+Lookup (CV),same,2,moderate,minimal/mild,2325.0,14.0849
+Lookup (CV),same,2,moderate,moderate,11501.0,69.6735
+Lookup (CV),same,2,moderate,severe,2681.0,16.2416
+Lookup (CV),same,2,severe,minimal/mild,14.0,0.1281
+Lookup (CV),same,2,severe,moderate,2516.0,23.0255
+Lookup (CV),same,2,severe,severe,8397.0,76.8463
+"CART (own, tuned)",own,2,minimal/mild,minimal/mild,11913.0,86.6148
+"CART (own, tuned)",own,2,minimal/mild,moderate,1821.0,13.2398
+"CART (own, tuned)",own,2,minimal/mild,severe,20.0,0.1454
+"CART (own, tuned)",own,2,moderate,minimal/mild,2325.0,14.0849
+"CART (own, tuned)",own,2,moderate,moderate,11501.0,69.6735
+"CART (own, tuned)",own,2,moderate,severe,2681.0,16.2416
+"CART (own, tuned)",own,2,severe,minimal/mild,14.0,0.1281
+"CART (own, tuned)",own,2,severe,moderate,2516.0,23.0255
+"CART (own, tuned)",own,2,severe,severe,8397.0,76.8463
+"CART (own, tuned)",same,2,minimal/mild,minimal/mild,11913.0,86.6148
+"CART (own, tuned)",same,2,minimal/mild,moderate,1821.0,13.2398
+"CART (own, tuned)",same,2,minimal/mild,severe,20.0,0.1454
+"CART (own, tuned)",same,2,moderate,minimal/mild,2325.0,14.0849
+"CART (own, tuned)",same,2,moderate,moderate,11501.0,69.6735
+"CART (own, tuned)",same,2,moderate,severe,2681.0,16.2416
+"CART (own, tuned)",same,2,severe,minimal/mild,14.0,0.1281
+"CART (own, tuned)",same,2,severe,moderate,2516.0,23.0255
+"CART (own, tuned)",same,2,severe,severe,8397.0,76.8463
+"Forest (own, tuned)",own,2,minimal/mild,minimal/mild,11913.0,86.6148
+"Forest (own, tuned)",own,2,minimal/mild,moderate,1821.0,13.2398
+"Forest (own, tuned)",own,2,minimal/mild,severe,20.0,0.1454
+"Forest (own, tuned)",own,2,moderate,minimal/mild,2325.0,14.0849
+"Forest (own, tuned)",own,2,moderate,moderate,11501.0,69.6735
+"Forest (own, tuned)",own,2,moderate,severe,2681.0,16.2416
+"Forest (own, tuned)",own,2,severe,minimal/mild,14.0,0.1281
+"Forest (own, tuned)",own,2,severe,moderate,2516.0,23.0255
+"Forest (own, tuned)",own,2,severe,severe,8397.0,76.8463
+"Forest (own, tuned)",same,2,minimal/mild,minimal/mild,11913.0,86.6148
+"Forest (own, tuned)",same,2,minimal/mild,moderate,1821.0,13.2398
+"Forest (own, tuned)",same,2,minimal/mild,severe,20.0,0.1454
+"Forest (own, tuned)",same,2,moderate,minimal/mild,2325.0,14.0849
+"Forest (own, tuned)",same,2,moderate,moderate,11501.0,69.6735
+"Forest (own, tuned)",same,2,moderate,severe,2681.0,16.2416
+"Forest (own, tuned)",same,2,severe,minimal/mild,14.0,0.1281
+"Forest (own, tuned)",same,2,severe,moderate,2516.0,23.0255
+"Forest (own, tuned)",same,2,severe,severe,8397.0,76.8463
+Scaled partial sum,own,3,minimal/mild,minimal/mild,11910.0,86.593
+Scaled partial sum,own,3,minimal/mild,moderate,1844.0,13.407
+Scaled partial sum,own,3,minimal/mild,severe,0.0,0.0
+Scaled partial sum,own,3,moderate,minimal/mild,1516.0,9.184
+Scaled partial sum,own,3,moderate,moderate,13004.0,78.7787
+Scaled partial sum,own,3,moderate,severe,1987.0,12.0373
+Scaled partial sum,own,3,severe,minimal/mild,2.0,0.0183
+Scaled partial sum,own,3,severe,moderate,2241.0,20.5088
+Scaled partial sum,own,3,severe,severe,8684.0,79.4729
+Scaled partial sum,same,3,minimal/mild,minimal/mild,11910.0,86.593
+Scaled partial sum,same,3,minimal/mild,moderate,1844.0,13.407
+Scaled partial sum,same,3,minimal/mild,severe,0.0,0.0
+Scaled partial sum,same,3,moderate,minimal/mild,1516.0,9.184
+Scaled partial sum,same,3,moderate,moderate,13004.0,78.7787
+Scaled partial sum,same,3,moderate,severe,1987.0,12.0373
+Scaled partial sum,same,3,severe,minimal/mild,2.0,0.0183
+Scaled partial sum,same,3,severe,moderate,2241.0,20.5088
+Scaled partial sum,same,3,severe,severe,8684.0,79.4729
+Logistic regression,own,3,minimal/mild,minimal/mild,12016.0,87.3637
+Logistic regression,own,3,minimal/mild,moderate,1738.0,12.6363
+Logistic regression,own,3,minimal/mild,severe,0.0,0.0
+Logistic regression,own,3,moderate,minimal/mild,1848.0,11.1953
+Logistic regression,own,3,moderate,moderate,12383.0,75.0167
+Logistic regression,own,3,moderate,severe,2276.0,13.7881
+Logistic regression,own,3,severe,minimal/mild,1.0,0.0092
+Logistic regression,own,3,severe,moderate,1862.0,17.0404
+Logistic regression,own,3,severe,severe,9064.0,82.9505
+Logistic regression,same,3,minimal/mild,minimal/mild,11959.0,86.9493
+Logistic regression,same,3,minimal/mild,moderate,1795.0,13.0507
+Logistic regression,same,3,minimal/mild,severe,0.0,0.0
+Logistic regression,same,3,moderate,minimal/mild,1550.0,9.39
+Logistic regression,same,3,moderate,moderate,12970.0,78.5727
+Logistic regression,same,3,moderate,severe,1987.0,12.0373
+Logistic regression,same,3,severe,minimal/mild,2.0,0.0183
+Logistic regression,same,3,severe,moderate,2241.0,20.5088
+Logistic regression,same,3,severe,severe,8684.0,79.4729
+Lookup (CV),own,3,minimal/mild,minimal/mild,12159.0,88.4034
+Lookup (CV),own,3,minimal/mild,moderate,1595.0,11.5966
+Lookup (CV),own,3,minimal/mild,severe,0.0,0.0
+Lookup (CV),own,3,moderate,minimal/mild,1843.0,11.165
+Lookup (CV),own,3,moderate,moderate,12493.0,75.683
+Lookup (CV),own,3,moderate,severe,2171.0,13.152
+Lookup (CV),own,3,severe,minimal/mild,1.0,0.0092
+Lookup (CV),own,3,severe,moderate,2085.0,19.0812
+Lookup (CV),own,3,severe,severe,8841.0,80.9097
+Lookup (CV),same,3,minimal/mild,minimal/mild,12150.0,88.3379
+Lookup (CV),same,3,minimal/mild,moderate,1604.0,11.6621
+Lookup (CV),same,3,minimal/mild,severe,0.0,0.0
+Lookup (CV),same,3,moderate,minimal/mild,1728.0,10.4683
+Lookup (CV),same,3,moderate,moderate,12792.0,77.4944
+Lookup (CV),same,3,moderate,severe,1987.0,12.0373
+Lookup (CV),same,3,severe,minimal/mild,2.0,0.0183
+Lookup (CV),same,3,severe,moderate,2241.0,20.5088
+Lookup (CV),same,3,severe,severe,8684.0,79.4729
+"CART (own, tuned)",own,3,minimal/mild,minimal/mild,12159.0,88.4034
+"CART (own, tuned)",own,3,minimal/mild,moderate,1595.0,11.5966
+"CART (own, tuned)",own,3,minimal/mild,severe,0.0,0.0
+"CART (own, tuned)",own,3,moderate,minimal/mild,1843.0,11.165
+"CART (own, tuned)",own,3,moderate,moderate,12493.0,75.683
+"CART (own, tuned)",own,3,moderate,severe,2171.0,13.152
+"CART (own, tuned)",own,3,severe,minimal/mild,1.0,0.0092
+"CART (own, tuned)",own,3,severe,moderate,2085.0,19.0812
+"CART (own, tuned)",own,3,severe,severe,8841.0,80.9097
+"CART (own, tuned)",same,3,minimal/mild,minimal/mild,12150.0,88.3379
+"CART (own, tuned)",same,3,minimal/mild,moderate,1604.0,11.6621
+"CART (own, tuned)",same,3,minimal/mild,severe,0.0,0.0
+"CART (own, tuned)",same,3,moderate,minimal/mild,1728.0,10.4683
+"CART (own, tuned)",same,3,moderate,moderate,12792.0,77.4944
+"CART (own, tuned)",same,3,moderate,severe,1987.0,12.0373
+"CART (own, tuned)",same,3,severe,minimal/mild,2.0,0.0183
+"CART (own, tuned)",same,3,severe,moderate,2241.0,20.5088
+"CART (own, tuned)",same,3,severe,severe,8684.0,79.4729
+"Forest (own, tuned)",own,3,minimal/mild,minimal/mild,12142.0,88.2798
+"Forest (own, tuned)",own,3,minimal/mild,moderate,1612.0,11.7202
+"Forest (own, tuned)",own,3,minimal/mild,severe,0.0,0.0
+"Forest (own, tuned)",own,3,moderate,minimal/mild,1828.0,11.0741
+"Forest (own, tuned)",own,3,moderate,moderate,12508.0,75.7739
+"Forest (own, tuned)",own,3,moderate,severe,2171.0,13.152
+"Forest (own, tuned)",own,3,severe,minimal/mild,1.0,0.0092
+"Forest (own, tuned)",own,3,severe,moderate,2085.0,19.0812
+"Forest (own, tuned)",own,3,severe,severe,8841.0,80.9097
+"Forest (own, tuned)",same,3,minimal/mild,minimal/mild,12133.0,88.2143
+"Forest (own, tuned)",same,3,minimal/mild,moderate,1621.0,11.7857
+"Forest (own, tuned)",same,3,minimal/mild,severe,0.0,0.0
+"Forest (own, tuned)",same,3,moderate,minimal/mild,1713.0,10.3774
+"Forest (own, tuned)",same,3,moderate,moderate,12807.0,77.5853
+"Forest (own, tuned)",same,3,moderate,severe,1987.0,12.0373
+"Forest (own, tuned)",same,3,severe,minimal/mild,2.0,0.0183
+"Forest (own, tuned)",same,3,severe,moderate,2241.0,20.5088
+"Forest (own, tuned)",same,3,severe,severe,8684.0,79.4729
+Scaled partial sum,own,4,minimal/mild,minimal/mild,11826.0,85.9823
+Scaled partial sum,own,4,minimal/mild,moderate,1928.0,14.0177
+Scaled partial sum,own,4,minimal/mild,severe,0.0,0.0
+Scaled partial sum,own,4,moderate,minimal/mild,1455.0,8.8144
+Scaled partial sum,own,4,moderate,moderate,13310.0,80.6325
+Scaled partial sum,own,4,moderate,severe,1742.0,10.5531
+Scaled partial sum,own,4,severe,minimal/mild,0.0,0.0
+Scaled partial sum,own,4,severe,moderate,1652.0,15.1185
+Scaled partial sum,own,4,severe,severe,9275.0,84.8815
+Scaled partial sum,same,4,minimal/mild,minimal/mild,11826.0,85.9823
+Scaled partial sum,same,4,minimal/mild,moderate,1928.0,14.0177
+Scaled partial sum,same,4,minimal/mild,severe,0.0,0.0
+Scaled partial sum,same,4,moderate,minimal/mild,1455.0,8.8144
+Scaled partial sum,same,4,moderate,moderate,13310.0,80.6325
+Scaled partial sum,same,4,moderate,severe,1742.0,10.5531
+Scaled partial sum,same,4,severe,minimal/mild,0.0,0.0
+Scaled partial sum,same,4,severe,moderate,1652.0,15.1185
+Scaled partial sum,same,4,severe,severe,9275.0,84.8815
+Logistic regression,own,4,minimal/mild,minimal/mild,12497.0,90.8608
+Logistic regression,own,4,minimal/mild,moderate,1257.0,9.1392
+Logistic regression,own,4,minimal/mild,severe,0.0,0.0
+Logistic regression,own,4,moderate,minimal/mild,1914.0,11.5951
+Logistic regression,own,4,moderate,moderate,12875.0,77.9972
+Logistic regression,own,4,moderate,severe,1718.0,10.4077
+Logistic regression,own,4,severe,minimal/mild,0.0,0.0
+Logistic regression,own,4,severe,moderate,1572.0,14.3864
+Logistic regression,own,4,severe,severe,9355.0,85.6136
+Logistic regression,same,4,minimal/mild,minimal/mild,11866.0,86.2731
+Logistic regression,same,4,minimal/mild,moderate,1888.0,13.7269
+Logistic regression,same,4,minimal/mild,severe,0.0,0.0
+Logistic regression,same,4,moderate,minimal/mild,1472.0,8.9174
+Logistic regression,same,4,moderate,moderate,13367.0,80.9778
+Logistic regression,same,4,moderate,severe,1668.0,10.1048
+Logistic regression,same,4,severe,minimal/mild,0.0,0.0
+Logistic regression,same,4,severe,moderate,1734.0,15.8689
+Logistic regression,same,4,severe,severe,9193.0,84.1311
+Lookup (CV),own,4,minimal/mild,minimal/mild,12227.0,88.8978
+Lookup (CV),own,4,minimal/mild,moderate,1527.0,11.1022
+Lookup (CV),own,4,minimal/mild,severe,0.0,0.0
+Lookup (CV),own,4,moderate,minimal/mild,1493.0,9.0446
+Lookup (CV),own,4,moderate,moderate,13242.0,80.2205
+Lookup (CV),own,4,moderate,severe,1772.0,10.7348
+Lookup (CV),own,4,severe,minimal/mild,0.0,0.0
+Lookup (CV),own,4,severe,moderate,1709.0,15.6402
+Lookup (CV),own,4,severe,severe,9218.0,84.3598
+Lookup (CV),same,4,minimal/mild,minimal/mild,11848.0,86.1422
+Lookup (CV),same,4,minimal/mild,moderate,1906.0,13.8578
+Lookup (CV),same,4,minimal/mild,severe,0.0,0.0
+Lookup (CV),same,4,moderate,minimal/mild,1509.0,9.1416
+Lookup (CV),same,4,moderate,moderate,13235.0,80.1781
+Lookup (CV),same,4,moderate,severe,1763.0,10.6803
+Lookup (CV),same,4,severe,minimal/mild,0.0,0.0
+Lookup (CV),same,4,severe,moderate,1684.0,15.4114
+Lookup (CV),same,4,severe,severe,9243.0,84.5886
+"CART (own, tuned)",own,4,minimal/mild,minimal/mild,12230.0,88.9196
+"CART (own, tuned)",own,4,minimal/mild,moderate,1524.0,11.0804
+"CART (own, tuned)",own,4,minimal/mild,severe,0.0,0.0
+"CART (own, tuned)",own,4,moderate,minimal/mild,1493.0,9.0446
+"CART (own, tuned)",own,4,moderate,moderate,13248.0,80.2569
+"CART (own, tuned)",own,4,moderate,severe,1766.0,10.6985
+"CART (own, tuned)",own,4,severe,minimal/mild,0.0,0.0
+"CART (own, tuned)",own,4,severe,moderate,1711.0,15.6585
+"CART (own, tuned)",own,4,severe,severe,9216.0,84.3415
+"CART (own, tuned)",same,4,minimal/mild,minimal/mild,11848.0,86.1422
+"CART (own, tuned)",same,4,minimal/mild,moderate,1906.0,13.8578
+"CART (own, tuned)",same,4,minimal/mild,severe,0.0,0.0
+"CART (own, tuned)",same,4,moderate,minimal/mild,1509.0,9.1416
+"CART (own, tuned)",same,4,moderate,moderate,13235.0,80.1781
+"CART (own, tuned)",same,4,moderate,severe,1763.0,10.6803
+"CART (own, tuned)",same,4,severe,minimal/mild,0.0,0.0
+"CART (own, tuned)",same,4,severe,moderate,1684.0,15.4114
+"CART (own, tuned)",same,4,severe,severe,9243.0,84.5886
+"Forest (own, tuned)",own,4,minimal/mild,minimal/mild,12168.0,88.4688
+"Forest (own, tuned)",own,4,minimal/mild,moderate,1586.0,11.5312
+"Forest (own, tuned)",own,4,minimal/mild,severe,0.0,0.0
+"Forest (own, tuned)",own,4,moderate,minimal/mild,1595.0,9.6626
+"Forest (own, tuned)",own,4,moderate,moderate,13123.0,79.4996
+"Forest (own, tuned)",own,4,moderate,severe,1789.0,10.8378
+"Forest (own, tuned)",own,4,severe,minimal/mild,0.0,0.0
+"Forest (own, tuned)",own,4,severe,moderate,1704.0,15.5944
+"Forest (own, tuned)",own,4,severe,severe,9223.0,84.4056
+"Forest (own, tuned)",same,4,minimal/mild,minimal/mild,11830.0,86.0113
+"Forest (own, tuned)",same,4,minimal/mild,moderate,1924.0,13.9887
+"Forest (own, tuned)",same,4,minimal/mild,severe,0.0,0.0
+"Forest (own, tuned)",same,4,moderate,minimal/mild,1484.0,8.9901
+"Forest (own, tuned)",same,4,moderate,moderate,13268.0,80.378
+"Forest (own, tuned)",same,4,moderate,severe,1755.0,10.6319
+"Forest (own, tuned)",same,4,severe,minimal/mild,0.0,0.0
+"Forest (own, tuned)",same,4,severe,moderate,1665.0,15.2375
+"Forest (own, tuned)",same,4,severe,severe,9262.0,84.7625
+Scaled partial sum,own,5,minimal/mild,minimal/mild,12717.0,92.4604
+Scaled partial sum,own,5,minimal/mild,moderate,1037.0,7.5396
+Scaled partial sum,own,5,minimal/mild,severe,0.0,0.0
+Scaled partial sum,own,5,moderate,minimal/mild,1271.0,7.6998
+Scaled partial sum,own,5,moderate,moderate,14105.0,85.4486
+Scaled partial sum,own,5,moderate,severe,1131.0,6.8516
+Scaled partial sum,own,5,severe,minimal/mild,0.0,0.0
+Scaled partial sum,own,5,severe,moderate,1640.0,15.0087
+Scaled partial sum,own,5,severe,severe,9287.0,84.9913
+Scaled partial sum,same,5,minimal/mild,minimal/mild,12717.0,92.4604
+Scaled partial sum,same,5,minimal/mild,moderate,1037.0,7.5396
+Scaled partial sum,same,5,minimal/mild,severe,0.0,0.0
+Scaled partial sum,same,5,moderate,minimal/mild,1271.0,7.6998
+Scaled partial sum,same,5,moderate,moderate,14105.0,85.4486
+Scaled partial sum,same,5,moderate,severe,1131.0,6.8516
+Scaled partial sum,same,5,severe,minimal/mild,0.0,0.0
+Scaled partial sum,same,5,severe,moderate,1640.0,15.0087
+Scaled partial sum,same,5,severe,severe,9287.0,84.9913
+Logistic regression,own,5,minimal/mild,minimal/mild,12623.0,91.7769
+Logistic regression,own,5,minimal/mild,moderate,1131.0,8.2231
+Logistic regression,own,5,minimal/mild,severe,0.0,0.0
+Logistic regression,own,5,moderate,minimal/mild,1174.0,7.1121
+Logistic regression,own,5,moderate,moderate,14064.0,85.2002
+Logistic regression,own,5,moderate,severe,1269.0,7.6876
+Logistic regression,own,5,severe,minimal/mild,0.0,0.0
+Logistic regression,own,5,severe,moderate,1400.0,12.8123
+Logistic regression,own,5,severe,severe,9527.0,87.1877
+Logistic regression,same,5,minimal/mild,minimal/mild,12708.0,92.3949
+Logistic regression,same,5,minimal/mild,moderate,1046.0,7.6051
+Logistic regression,same,5,minimal/mild,severe,0.0,0.0
+Logistic regression,same,5,moderate,minimal/mild,1218.0,7.3787
+Logistic regression,same,5,moderate,moderate,13953.0,84.5278
+Logistic regression,same,5,moderate,severe,1336.0,8.0935
+Logistic regression,same,5,severe,minimal/mild,0.0,0.0
+Logistic regression,same,5,severe,moderate,1278.0,11.6958
+Logistic regression,same,5,severe,severe,9649.0,88.3042
+Lookup (CV),own,5,minimal/mild,minimal/mild,12501.0,90.8899
+Lookup (CV),own,5,minimal/mild,moderate,1253.0,9.1101
+Lookup (CV),own,5,minimal/mild,severe,0.0,0.0
+Lookup (CV),own,5,moderate,minimal/mild,1329.0,8.0511
+Lookup (CV),own,5,moderate,moderate,13838.0,83.8311
+Lookup (CV),own,5,moderate,severe,1340.0,8.1178
+Lookup (CV),own,5,severe,minimal/mild,0.0,0.0
+Lookup (CV),own,5,severe,moderate,1509.0,13.8098
+Lookup (CV),own,5,severe,severe,9418.0,86.1902
+Lookup (CV),same,5,minimal/mild,minimal/mild,12094.0,87.9308
+Lookup (CV),same,5,minimal/mild,moderate,1660.0,12.0692
+Lookup (CV),same,5,minimal/mild,severe,0.0,0.0
+Lookup (CV),same,5,moderate,minimal/mild,1322.0,8.0087
+Lookup (CV),same,5,moderate,moderate,13860.0,83.9644
+Lookup (CV),same,5,moderate,severe,1325.0,8.0269
+Lookup (CV),same,5,severe,minimal/mild,0.0,0.0
+Lookup (CV),same,5,severe,moderate,1485.0,13.5902
+Lookup (CV),same,5,severe,severe,9442.0,86.4098
+"CART (own, tuned)",own,5,minimal/mild,minimal/mild,12493.0,90.8318
+"CART (own, tuned)",own,5,minimal/mild,moderate,1261.0,9.1682
+"CART (own, tuned)",own,5,minimal/mild,severe,0.0,0.0
+"CART (own, tuned)",own,5,moderate,minimal/mild,1354.0,8.2026
+"CART (own, tuned)",own,5,moderate,moderate,13785.0,83.51
+"CART (own, tuned)",own,5,moderate,severe,1368.0,8.2874
+"CART (own, tuned)",own,5,severe,minimal/mild,0.0,0.0
+"CART (own, tuned)",own,5,severe,moderate,1592.0,14.5694
+"CART (own, tuned)",own,5,severe,severe,9335.0,85.4306
+"CART (own, tuned)",same,5,minimal/mild,minimal/mild,12053.0,87.6327
+"CART (own, tuned)",same,5,minimal/mild,moderate,1701.0,12.3673
+"CART (own, tuned)",same,5,minimal/mild,severe,0.0,0.0
+"CART (own, tuned)",same,5,moderate,minimal/mild,1289.0,7.8088
+"CART (own, tuned)",same,5,moderate,moderate,13883.0,84.1037
+"CART (own, tuned)",same,5,moderate,severe,1335.0,8.0875
+"CART (own, tuned)",same,5,severe,minimal/mild,0.0,0.0
+"CART (own, tuned)",same,5,severe,moderate,1465.0,13.4072
+"CART (own, tuned)",same,5,severe,severe,9462.0,86.5928
+"Forest (own, tuned)",own,5,minimal/mild,minimal/mild,12354.0,89.8211
+"Forest (own, tuned)",own,5,minimal/mild,moderate,1400.0,10.1789
+"Forest (own, tuned)",own,5,minimal/mild,severe,0.0,0.0
+"Forest (own, tuned)",own,5,moderate,minimal/mild,1231.0,7.4574
+"Forest (own, tuned)",own,5,moderate,moderate,13866.0,84.0007
+"Forest (own, tuned)",own,5,moderate,severe,1410.0,8.5418
+"Forest (own, tuned)",own,5,severe,minimal/mild,0.0,0.0
+"Forest (own, tuned)",own,5,severe,moderate,1611.0,14.7433
+"Forest (own, tuned)",own,5,severe,severe,9316.0,85.2567
+"Forest (own, tuned)",same,5,minimal/mild,minimal/mild,12436.0,90.4173
+"Forest (own, tuned)",same,5,minimal/mild,moderate,1318.0,9.5827
+"Forest (own, tuned)",same,5,minimal/mild,severe,0.0,0.0
+"Forest (own, tuned)",same,5,moderate,minimal/mild,1161.0,7.0334
+"Forest (own, tuned)",same,5,moderate,moderate,13994.0,84.7762
+"Forest (own, tuned)",same,5,moderate,severe,1352.0,8.1905
+"Forest (own, tuned)",same,5,severe,minimal/mild,0.0,0.0
+"Forest (own, tuned)",same,5,severe,moderate,1363.0,12.4737
+"Forest (own, tuned)",same,5,severe,severe,9564.0,87.5263
+Scaled partial sum,own,6,minimal/mild,minimal/mild,12789.0,92.9839
+Scaled partial sum,own,6,minimal/mild,moderate,965.0,7.0161
+Scaled partial sum,own,6,minimal/mild,severe,0.0,0.0
+Scaled partial sum,own,6,moderate,minimal/mild,911.0,5.5189
+Scaled partial sum,own,6,moderate,moderate,14226.0,86.1816
+Scaled partial sum,own,6,moderate,severe,1370.0,8.2995
+Scaled partial sum,own,6,severe,minimal/mild,0.0,0.0
+Scaled partial sum,own,6,severe,moderate,753.0,6.8912
+Scaled partial sum,own,6,severe,severe,10174.0,93.1088
+Scaled partial sum,same,6,minimal/mild,minimal/mild,12789.0,92.9839
+Scaled partial sum,same,6,minimal/mild,moderate,965.0,7.0161
+Scaled partial sum,same,6,minimal/mild,severe,0.0,0.0
+Scaled partial sum,same,6,moderate,minimal/mild,911.0,5.5189
+Scaled partial sum,same,6,moderate,moderate,14226.0,86.1816
+Scaled partial sum,same,6,moderate,severe,1370.0,8.2995
+Scaled partial sum,same,6,severe,minimal/mild,0.0,0.0
+Scaled partial sum,same,6,severe,moderate,753.0,6.8912
+Scaled partial sum,same,6,severe,severe,10174.0,93.1088
+Logistic regression,own,6,minimal/mild,minimal/mild,12716.0,92.4531
+Logistic regression,own,6,minimal/mild,moderate,1038.0,7.5469
+Logistic regression,own,6,minimal/mild,severe,0.0,0.0
+Logistic regression,own,6,moderate,minimal/mild,1020.0,6.1792
+Logistic regression,own,6,moderate,moderate,14351.0,86.9389
+Logistic regression,own,6,moderate,severe,1136.0,6.8819
+Logistic regression,own,6,severe,minimal/mild,0.0,0.0
+Logistic regression,own,6,severe,moderate,1085.0,9.9295
+Logistic regression,own,6,severe,severe,9842.0,90.0705
+Logistic regression,same,6,minimal/mild,minimal/mild,12707.0,92.3877
+Logistic regression,same,6,minimal/mild,moderate,1047.0,7.6123
+Logistic regression,same,6,minimal/mild,severe,0.0,0.0
+Logistic regression,same,6,moderate,minimal/mild,836.0,5.0645
+Logistic regression,same,6,moderate,moderate,14505.0,87.8718
+Logistic regression,same,6,moderate,severe,1166.0,7.0637
+Logistic regression,same,6,severe,minimal/mild,0.0,0.0
+Logistic regression,same,6,severe,moderate,952.0,8.7124
+Logistic regression,same,6,severe,severe,9975.0,91.2876
+Lookup (CV),own,6,minimal/mild,minimal/mild,12400.0,90.1556
+Lookup (CV),own,6,minimal/mild,moderate,1354.0,9.8444
+Lookup (CV),own,6,minimal/mild,severe,0.0,0.0
+Lookup (CV),own,6,moderate,minimal/mild,1095.0,6.6335
+Lookup (CV),own,6,moderate,moderate,14195.0,85.9938
+Lookup (CV),own,6,moderate,severe,1217.0,7.3726
+Lookup (CV),own,6,severe,minimal/mild,0.0,0.0
+Lookup (CV),own,6,severe,moderate,1572.0,14.3864
+Lookup (CV),own,6,severe,severe,9355.0,85.6136
+Lookup (CV),same,6,minimal/mild,minimal/mild,12488.0,90.7954
+Lookup (CV),same,6,minimal/mild,moderate,1266.0,9.2046
+Lookup (CV),same,6,minimal/mild,severe,0.0,0.0
+Lookup (CV),same,6,moderate,minimal/mild,1221.0,7.3969
+Lookup (CV),same,6,moderate,moderate,14098.0,85.4062
+Lookup (CV),same,6,moderate,severe,1188.0,7.1969
+Lookup (CV),same,6,severe,minimal/mild,0.0,0.0
+Lookup (CV),same,6,severe,moderate,1308.0,11.9703
+Lookup (CV),same,6,severe,severe,9619.0,88.0297
+"CART (own, tuned)",own,6,minimal/mild,minimal/mild,12519.0,91.0208
+"CART (own, tuned)",own,6,minimal/mild,moderate,1235.0,8.9792
+"CART (own, tuned)",own,6,minimal/mild,severe,0.0,0.0
+"CART (own, tuned)",own,6,moderate,minimal/mild,1238.0,7.4998
+"CART (own, tuned)",own,6,moderate,moderate,13955.0,84.5399
+"CART (own, tuned)",own,6,moderate,severe,1314.0,7.9603
+"CART (own, tuned)",own,6,severe,minimal/mild,0.0,0.0
+"CART (own, tuned)",own,6,severe,moderate,1423.0,13.0228
+"CART (own, tuned)",own,6,severe,severe,9504.0,86.9772
+"CART (own, tuned)",same,6,minimal/mild,minimal/mild,12614.0,91.7115
+"CART (own, tuned)",same,6,minimal/mild,moderate,1140.0,8.2885
+"CART (own, tuned)",same,6,minimal/mild,severe,0.0,0.0
+"CART (own, tuned)",same,6,moderate,minimal/mild,1276.0,7.7301
+"CART (own, tuned)",same,6,moderate,moderate,13985.0,84.7216
+"CART (own, tuned)",same,6,moderate,severe,1246.0,7.5483
+"CART (own, tuned)",same,6,severe,minimal/mild,0.0,0.0
+"CART (own, tuned)",same,6,severe,moderate,1286.0,11.769
+"CART (own, tuned)",same,6,severe,severe,9641.0,88.231
+"Forest (own, tuned)",own,6,minimal/mild,minimal/mild,12513.0,90.9772
+"Forest (own, tuned)",own,6,minimal/mild,moderate,1241.0,9.0228
+"Forest (own, tuned)",own,6,minimal/mild,severe,0.0,0.0
+"Forest (own, tuned)",own,6,moderate,minimal/mild,1039.0,6.2943
+"Forest (own, tuned)",own,6,moderate,moderate,14305.0,86.6602
+"Forest (own, tuned)",own,6,moderate,severe,1163.0,7.0455
+"Forest (own, tuned)",own,6,severe,minimal/mild,0.0,0.0
+"Forest (own, tuned)",own,6,severe,moderate,1515.0,13.8647
+"Forest (own, tuned)",own,6,severe,severe,9412.0,86.1353
+"Forest (own, tuned)",same,6,minimal/mild,minimal/mild,12570.0,91.3916
+"Forest (own, tuned)",same,6,minimal/mild,moderate,1184.0,8.6084
+"Forest (own, tuned)",same,6,minimal/mild,severe,0.0,0.0
+"Forest (own, tuned)",same,6,moderate,minimal/mild,863.0,5.2281
+"Forest (own, tuned)",same,6,moderate,moderate,14644.0,88.7139
+"Forest (own, tuned)",same,6,moderate,severe,1000.0,6.058
+"Forest (own, tuned)",same,6,severe,minimal/mild,0.0,0.0
+"Forest (own, tuned)",same,6,severe,moderate,1367.0,12.5103
+"Forest (own, tuned)",same,6,severe,severe,9560.0,87.4897
+Scaled partial sum,own,7,minimal/mild,minimal/mild,13119.0,95.3832
+Scaled partial sum,own,7,minimal/mild,moderate,635.0,4.6168
+Scaled partial sum,own,7,minimal/mild,severe,0.0,0.0
+Scaled partial sum,own,7,moderate,minimal/mild,684.0,4.1437
+Scaled partial sum,own,7,moderate,moderate,14966.0,90.6646
+Scaled partial sum,own,7,moderate,severe,857.0,5.1917
+Scaled partial sum,own,7,severe,minimal/mild,0.0,0.0
+Scaled partial sum,own,7,severe,moderate,1086.0,9.9387
+Scaled partial sum,own,7,severe,severe,9841.0,90.0613
+Scaled partial sum,same,7,minimal/mild,minimal/mild,13119.0,95.3832
+Scaled partial sum,same,7,minimal/mild,moderate,635.0,4.6168
+Scaled partial sum,same,7,minimal/mild,severe,0.0,0.0
+Scaled partial sum,same,7,moderate,minimal/mild,684.0,4.1437
+Scaled partial sum,same,7,moderate,moderate,14966.0,90.6646
+Scaled partial sum,same,7,moderate,severe,857.0,5.1917
+Scaled partial sum,same,7,severe,minimal/mild,0.0,0.0
+Scaled partial sum,same,7,severe,moderate,1086.0,9.9387
+Scaled partial sum,same,7,severe,severe,9841.0,90.0613
+Logistic regression,own,7,minimal/mild,minimal/mild,12959.0,94.2199
+Logistic regression,own,7,minimal/mild,moderate,795.0,5.7801
+Logistic regression,own,7,minimal/mild,severe,0.0,0.0
+Logistic regression,own,7,moderate,minimal/mild,702.0,4.2527
+Logistic regression,own,7,moderate,moderate,15140.0,91.7187
+Logistic regression,own,7,moderate,severe,665.0,4.0286
+Logistic regression,own,7,severe,minimal/mild,0.0,0.0
+Logistic regression,own,7,severe,moderate,677.0,6.1957
+Logistic regression,own,7,severe,severe,10250.0,93.8043
+Logistic regression,same,7,minimal/mild,minimal/mild,13094.0,95.2014
+Logistic regression,same,7,minimal/mild,moderate,660.0,4.7986
+Logistic regression,same,7,minimal/mild,severe,0.0,0.0
+Logistic regression,same,7,moderate,minimal/mild,658.0,3.9862
+Logistic regression,same,7,moderate,moderate,14879.0,90.1375
+Logistic regression,same,7,moderate,severe,970.0,5.8763
+Logistic regression,same,7,severe,minimal/mild,0.0,0.0
+Logistic regression,same,7,severe,moderate,889.0,8.1358
+Logistic regression,same,7,severe,severe,10038.0,91.8642
+Lookup (CV),own,7,minimal/mild,minimal/mild,12103.0,87.9962
+Lookup (CV),own,7,minimal/mild,moderate,1651.0,12.0038
+Lookup (CV),own,7,minimal/mild,severe,0.0,0.0
+Lookup (CV),own,7,moderate,minimal/mild,941.0,5.7006
+Lookup (CV),own,7,moderate,moderate,14512.0,87.9142
+Lookup (CV),own,7,moderate,severe,1054.0,6.3852
+Lookup (CV),own,7,severe,minimal/mild,0.0,0.0
+Lookup (CV),own,7,severe,moderate,1852.0,16.9488
+Lookup (CV),own,7,severe,severe,9075.0,83.0512
+Lookup (CV),same,7,minimal/mild,minimal/mild,11859.0,86.2222
+Lookup (CV),same,7,minimal/mild,moderate,1895.0,13.7778
+Lookup (CV),same,7,minimal/mild,severe,0.0,0.0
+Lookup (CV),same,7,moderate,minimal/mild,847.0,5.1312
+Lookup (CV),same,7,moderate,moderate,14530.0,88.0233
+Lookup (CV),same,7,moderate,severe,1130.0,6.8456
+Lookup (CV),same,7,severe,minimal/mild,0.0,0.0
+Lookup (CV),same,7,severe,moderate,1737.0,15.8964
+Lookup (CV),same,7,severe,severe,9190.0,84.1036
+"CART (own, tuned)",own,7,minimal/mild,minimal/mild,12174.0,88.5124
+"CART (own, tuned)",own,7,minimal/mild,moderate,1580.0,11.4876
+"CART (own, tuned)",own,7,minimal/mild,severe,0.0,0.0
+"CART (own, tuned)",own,7,moderate,minimal/mild,1059.0,6.4155
+"CART (own, tuned)",own,7,moderate,moderate,14150.0,85.7212
+"CART (own, tuned)",own,7,moderate,severe,1298.0,7.8633
+"CART (own, tuned)",own,7,severe,minimal/mild,0.0,0.0
+"CART (own, tuned)",own,7,severe,moderate,1379.0,12.6201
+"CART (own, tuned)",own,7,severe,severe,9548.0,87.3799
+"CART (own, tuned)",same,7,minimal/mild,minimal/mild,12674.0,92.1477
+"CART (own, tuned)",same,7,minimal/mild,moderate,1080.0,7.8523
+"CART (own, tuned)",same,7,minimal/mild,severe,0.0,0.0
+"CART (own, tuned)",same,7,moderate,minimal/mild,1127.0,6.8274
+"CART (own, tuned)",same,7,moderate,moderate,14119.0,85.5334
+"CART (own, tuned)",same,7,moderate,severe,1261.0,7.6392
+"CART (own, tuned)",same,7,severe,minimal/mild,0.0,0.0
+"CART (own, tuned)",same,7,severe,moderate,1435.0,13.1326
+"CART (own, tuned)",same,7,severe,severe,9492.0,86.8674
+"Forest (own, tuned)",own,7,minimal/mild,minimal/mild,12279.0,89.2758
+"Forest (own, tuned)",own,7,minimal/mild,moderate,1475.0,10.7242
+"Forest (own, tuned)",own,7,minimal/mild,severe,0.0,0.0
+"Forest (own, tuned)",own,7,moderate,minimal/mild,697.0,4.2225
+"Forest (own, tuned)",own,7,moderate,moderate,14863.0,90.0406
+"Forest (own, tuned)",own,7,moderate,severe,947.0,5.737
+"Forest (own, tuned)",own,7,severe,minimal/mild,0.0,0.0
+"Forest (own, tuned)",own,7,severe,moderate,1351.0,12.3639
+"Forest (own, tuned)",own,7,severe,severe,9576.0,87.6361
+"Forest (own, tuned)",same,7,minimal/mild,minimal/mild,12685.0,92.2277
+"Forest (own, tuned)",same,7,minimal/mild,moderate,1069.0,7.7723
+"Forest (own, tuned)",same,7,minimal/mild,severe,0.0,0.0
+"Forest (own, tuned)",same,7,moderate,minimal/mild,677.0,4.1013
+"Forest (own, tuned)",same,7,moderate,moderate,14877.0,90.1254
+"Forest (own, tuned)",same,7,moderate,severe,953.0,5.7733
+"Forest (own, tuned)",same,7,severe,minimal/mild,0.0,0.0
+"Forest (own, tuned)",same,7,severe,moderate,1254.0,11.4762
+"Forest (own, tuned)",same,7,severe,severe,9673.0,88.5238
+Scaled partial sum,own,8,minimal/mild,minimal/mild,13605.0,98.9167
+Scaled partial sum,own,8,minimal/mild,moderate,149.0,1.0833
+Scaled partial sum,own,8,minimal/mild,severe,0.0,0.0
+Scaled partial sum,own,8,moderate,minimal/mild,795.0,4.8161
+Scaled partial sum,own,8,moderate,moderate,14828.0,89.8286
+Scaled partial sum,own,8,moderate,severe,884.0,5.3553
+Scaled partial sum,own,8,severe,minimal/mild,0.0,0.0
+Scaled partial sum,own,8,severe,moderate,0.0,0.0
+Scaled partial sum,own,8,severe,severe,10927.0,100.0
+Scaled partial sum,same,8,minimal/mild,minimal/mild,13605.0,98.9167
+Scaled partial sum,same,8,minimal/mild,moderate,149.0,1.0833
+Scaled partial sum,same,8,minimal/mild,severe,0.0,0.0
+Scaled partial sum,same,8,moderate,minimal/mild,795.0,4.8161
+Scaled partial sum,same,8,moderate,moderate,14828.0,89.8286
+Scaled partial sum,same,8,moderate,severe,884.0,5.3553
+Scaled partial sum,same,8,severe,minimal/mild,0.0,0.0
+Scaled partial sum,same,8,severe,moderate,0.0,0.0
+Scaled partial sum,same,8,severe,severe,10927.0,100.0
+Logistic regression,own,8,minimal/mild,minimal/mild,13446.0,97.7607
+Logistic regression,own,8,minimal/mild,moderate,308.0,2.2393
+Logistic regression,own,8,minimal/mild,severe,0.0,0.0
+Logistic regression,own,8,moderate,minimal/mild,384.0,2.3263
+Logistic regression,own,8,moderate,moderate,15656.0,94.8446
+Logistic regression,own,8,moderate,severe,467.0,2.8291
+Logistic regression,own,8,severe,minimal/mild,0.0,0.0
+Logistic regression,own,8,severe,moderate,450.0,4.1182
+Logistic regression,own,8,severe,severe,10477.0,95.8818
+Logistic regression,same,8,minimal/mild,minimal/mild,13299.0,96.6919
+Logistic regression,same,8,minimal/mild,moderate,455.0,3.3081
+Logistic regression,same,8,minimal/mild,severe,0.0,0.0
+Logistic regression,same,8,moderate,minimal/mild,445.0,2.6958
+Logistic regression,same,8,moderate,moderate,15632.0,94.6992
+Logistic regression,same,8,moderate,severe,430.0,2.605
+Logistic regression,same,8,severe,minimal/mild,0.0,0.0
+Logistic regression,same,8,severe,moderate,337.0,3.0841
+Logistic regression,same,8,severe,severe,10590.0,96.9159
+Lookup (CV),own,8,minimal/mild,minimal/mild,10546.0,76.6759
+Lookup (CV),own,8,minimal/mild,moderate,3208.0,23.3241
+Lookup (CV),own,8,minimal/mild,severe,0.0,0.0
+Lookup (CV),own,8,moderate,minimal/mild,689.0,4.174
+Lookup (CV),own,8,moderate,moderate,15069.0,91.2885
+Lookup (CV),own,8,moderate,severe,749.0,4.5375
+Lookup (CV),own,8,severe,minimal/mild,0.0,0.0
+Lookup (CV),own,8,severe,moderate,2685.0,24.5722
+Lookup (CV),own,8,severe,severe,8242.0,75.4278
+Lookup (CV),same,8,minimal/mild,minimal/mild,10012.0,72.7934
+Lookup (CV),same,8,minimal/mild,moderate,3742.0,27.2066
+Lookup (CV),same,8,minimal/mild,severe,0.0,0.0
+Lookup (CV),same,8,moderate,minimal/mild,551.0,3.338
+Lookup (CV),same,8,moderate,moderate,15500.0,93.8996
+Lookup (CV),same,8,moderate,severe,456.0,2.7625
+Lookup (CV),same,8,severe,minimal/mild,0.0,0.0
+Lookup (CV),same,8,severe,moderate,4486.0,41.0543
+Lookup (CV),same,8,severe,severe,6441.0,58.9457
+"CART (own, tuned)",own,8,minimal/mild,minimal/mild,12694.0,92.2932
+"CART (own, tuned)",own,8,minimal/mild,moderate,1060.0,7.7068
+"CART (own, tuned)",own,8,minimal/mild,severe,0.0,0.0
+"CART (own, tuned)",own,8,moderate,minimal/mild,953.0,5.7733
+"CART (own, tuned)",own,8,moderate,moderate,14441.0,87.4841
+"CART (own, tuned)",own,8,moderate,severe,1113.0,6.7426
+"CART (own, tuned)",own,8,severe,minimal/mild,0.0,0.0
+"CART (own, tuned)",own,8,severe,moderate,1382.0,12.6476
+"CART (own, tuned)",own,8,severe,severe,9545.0,87.3524
+"CART (own, tuned)",same,8,minimal/mild,minimal/mild,12663.0,92.0678
+"CART (own, tuned)",same,8,minimal/mild,moderate,1091.0,7.9322
+"CART (own, tuned)",same,8,minimal/mild,severe,0.0,0.0
+"CART (own, tuned)",same,8,moderate,minimal/mild,1007.0,6.1004
+"CART (own, tuned)",same,8,moderate,moderate,14507.0,87.8839
+"CART (own, tuned)",same,8,moderate,severe,993.0,6.0156
+"CART (own, tuned)",same,8,severe,minimal/mild,0.0,0.0
+"CART (own, tuned)",same,8,severe,moderate,1679.0,15.3656
+"CART (own, tuned)",same,8,severe,severe,9248.0,84.6344
+"Forest (own, tuned)",own,8,minimal/mild,minimal/mild,12678.0,92.1768
+"Forest (own, tuned)",own,8,minimal/mild,moderate,1076.0,7.8232
+"Forest (own, tuned)",own,8,minimal/mild,severe,0.0,0.0
+"Forest (own, tuned)",own,8,moderate,minimal/mild,561.0,3.3986
+"Forest (own, tuned)",own,8,moderate,moderate,15299.0,92.6819
+"Forest (own, tuned)",own,8,moderate,severe,647.0,3.9195
+"Forest (own, tuned)",own,8,severe,minimal/mild,0.0,0.0
+"Forest (own, tuned)",own,8,severe,moderate,1160.0,10.6159
+"Forest (own, tuned)",own,8,severe,severe,9767.0,89.3841
+"Forest (own, tuned)",same,8,minimal/mild,minimal/mild,12758.0,92.7585
+"Forest (own, tuned)",same,8,minimal/mild,moderate,996.0,7.2415
+"Forest (own, tuned)",same,8,minimal/mild,severe,0.0,0.0
+"Forest (own, tuned)",same,8,moderate,minimal/mild,488.0,2.9563
+"Forest (own, tuned)",same,8,moderate,moderate,15502.0,93.9117
+"Forest (own, tuned)",same,8,moderate,severe,517.0,3.132
+"Forest (own, tuned)",same,8,severe,minimal/mild,0.0,0.0
+"Forest (own, tuned)",same,8,severe,moderate,1278.0,11.6958
+"Forest (own, tuned)",same,8,severe,severe,9649.0,88.3042
+Scaled partial sum,own,9,minimal/mild,minimal/mild,13754.0,100.0
+Scaled partial sum,own,9,minimal/mild,moderate,0.0,0.0
+Scaled partial sum,own,9,minimal/mild,severe,0.0,0.0
+Scaled partial sum,own,9,moderate,minimal/mild,0.0,0.0
+Scaled partial sum,own,9,moderate,moderate,16507.0,100.0
+Scaled partial sum,own,9,moderate,severe,0.0,0.0
+Scaled partial sum,own,9,severe,minimal/mild,0.0,0.0
+Scaled partial sum,own,9,severe,moderate,0.0,0.0
+Scaled partial sum,own,9,severe,severe,10927.0,100.0
+Scaled partial sum,same,9,minimal/mild,minimal/mild,13754.0,100.0
+Scaled partial sum,same,9,minimal/mild,moderate,0.0,0.0
+Scaled partial sum,same,9,minimal/mild,severe,0.0,0.0
+Scaled partial sum,same,9,moderate,minimal/mild,0.0,0.0
+Scaled partial sum,same,9,moderate,moderate,16507.0,100.0
+Scaled partial sum,same,9,moderate,severe,0.0,0.0
+Scaled partial sum,same,9,severe,minimal/mild,0.0,0.0
+Scaled partial sum,same,9,severe,moderate,0.0,0.0
+Scaled partial sum,same,9,severe,severe,10927.0,100.0
+Logistic regression,own,9,minimal/mild,minimal/mild,13754.0,100.0
+Logistic regression,own,9,minimal/mild,moderate,0.0,0.0
+Logistic regression,own,9,minimal/mild,severe,0.0,0.0
+Logistic regression,own,9,moderate,minimal/mild,0.0,0.0
+Logistic regression,own,9,moderate,moderate,16507.0,100.0
+Logistic regression,own,9,moderate,severe,0.0,0.0
+Logistic regression,own,9,severe,minimal/mild,0.0,0.0
+Logistic regression,own,9,severe,moderate,0.0,0.0
+Logistic regression,own,9,severe,severe,10927.0,100.0
+Logistic regression,same,9,minimal/mild,minimal/mild,13754.0,100.0
+Logistic regression,same,9,minimal/mild,moderate,0.0,0.0
+Logistic regression,same,9,minimal/mild,severe,0.0,0.0
+Logistic regression,same,9,moderate,minimal/mild,0.0,0.0
+Logistic regression,same,9,moderate,moderate,16507.0,100.0
+Logistic regression,same,9,moderate,severe,0.0,0.0
+Logistic regression,same,9,severe,minimal/mild,0.0,0.0
+Logistic regression,same,9,severe,moderate,0.0,0.0
+Logistic regression,same,9,severe,severe,10927.0,100.0
+Lookup (CV),own,9,minimal/mild,minimal/mild,0.0,0.0
+Lookup (CV),own,9,minimal/mild,moderate,13754.0,100.0
+Lookup (CV),own,9,minimal/mild,severe,0.0,0.0
+Lookup (CV),own,9,moderate,minimal/mild,0.0,0.0
+Lookup (CV),own,9,moderate,moderate,16507.0,100.0
+Lookup (CV),own,9,moderate,severe,0.0,0.0
+Lookup (CV),own,9,severe,minimal/mild,0.0,0.0
+Lookup (CV),own,9,severe,moderate,10927.0,100.0
+Lookup (CV),own,9,severe,severe,0.0,0.0
+Lookup (CV),same,9,minimal/mild,minimal/mild,0.0,0.0
+Lookup (CV),same,9,minimal/mild,moderate,13754.0,100.0
+Lookup (CV),same,9,minimal/mild,severe,0.0,0.0
+Lookup (CV),same,9,moderate,minimal/mild,0.0,0.0
+Lookup (CV),same,9,moderate,moderate,16507.0,100.0
+Lookup (CV),same,9,moderate,severe,0.0,0.0
+Lookup (CV),same,9,severe,minimal/mild,0.0,0.0
+Lookup (CV),same,9,severe,moderate,10927.0,100.0
+Lookup (CV),same,9,severe,severe,0.0,0.0
+"CART (own, tuned)",own,9,minimal/mild,minimal/mild,12754.0,92.7294
+"CART (own, tuned)",own,9,minimal/mild,moderate,1000.0,7.2706
+"CART (own, tuned)",own,9,minimal/mild,severe,0.0,0.0
+"CART (own, tuned)",own,9,moderate,minimal/mild,891.0,5.3977
+"CART (own, tuned)",own,9,moderate,moderate,14680.0,88.932
+"CART (own, tuned)",own,9,moderate,severe,936.0,5.6703
+"CART (own, tuned)",own,9,severe,minimal/mild,0.0,0.0
+"CART (own, tuned)",own,9,severe,moderate,1196.0,10.9454
+"CART (own, tuned)",own,9,severe,severe,9731.0,89.0546
+"CART (own, tuned)",same,9,minimal/mild,minimal/mild,12754.0,92.7294
+"CART (own, tuned)",same,9,minimal/mild,moderate,1000.0,7.2706
+"CART (own, tuned)",same,9,minimal/mild,severe,0.0,0.0
+"CART (own, tuned)",same,9,moderate,minimal/mild,891.0,5.3977
+"CART (own, tuned)",same,9,moderate,moderate,14680.0,88.932
+"CART (own, tuned)",same,9,moderate,severe,936.0,5.6703
+"CART (own, tuned)",same,9,severe,minimal/mild,0.0,0.0
+"CART (own, tuned)",same,9,severe,moderate,1196.0,10.9454
+"CART (own, tuned)",same,9,severe,severe,9731.0,89.0546
+"Forest (own, tuned)",own,9,minimal/mild,minimal/mild,13015.0,94.627
+"Forest (own, tuned)",own,9,minimal/mild,moderate,739.0,5.373
+"Forest (own, tuned)",own,9,minimal/mild,severe,0.0,0.0
+"Forest (own, tuned)",own,9,moderate,minimal/mild,318.0,1.9265
+"Forest (own, tuned)",own,9,moderate,moderate,15972.0,96.759
+"Forest (own, tuned)",own,9,moderate,severe,217.0,1.3146
+"Forest (own, tuned)",own,9,severe,minimal/mild,0.0,0.0
+"Forest (own, tuned)",own,9,severe,moderate,1026.0,9.3896
+"Forest (own, tuned)",own,9,severe,severe,9901.0,90.6104
+"Forest (own, tuned)",same,9,minimal/mild,minimal/mild,13015.0,94.627
+"Forest (own, tuned)",same,9,minimal/mild,moderate,739.0,5.373
+"Forest (own, tuned)",same,9,minimal/mild,severe,0.0,0.0
+"Forest (own, tuned)",same,9,moderate,minimal/mild,318.0,1.9265
+"Forest (own, tuned)",same,9,moderate,moderate,15972.0,96.759
+"Forest (own, tuned)",same,9,moderate,severe,217.0,1.3146
+"Forest (own, tuned)",same,9,severe,minimal/mild,0.0,0.0
+"Forest (own, tuned)",same,9,severe,moderate,1026.0,9.3896
+"Forest (own, tuned)",same,9,severe,severe,9901.0,90.6104
