@@ -109,3 +109,12 @@ Metrics: per-class F1 (focus on the moderate class), macro-F1, accuracy, quadrat
 ## Authors
 
 Emaan Asad, Fatimah Motiwala, Lamia Munir Shaikh.
+## External validation (Doi, NHANES 2021-2023)
+Download the Doi supplement (pone.0199235.s001.xlsx, PLOS ONE 2018, doi:10.1371/journal.pone.0199235) and NHANES 2021-2023 DPQ_L.xpt (CDC) into this folder, then run:
+
+    python data_doi.py
+    python data_nhanes.py
+    python external_validation.py --doi doi_clean.csv --nhanes nhanes_clean.csv --out results/external
+    python external_models.py --frozen results/test_data/final_frozen_choices.json --out results/external_models
+
+The cleaned CSVs (doi_clean.csv, nhanes_clean.csv) are committed, so the last two commands run without downloading anything. PHQ_data.csv (OSF) is still needed for external_models.py and is not committed.

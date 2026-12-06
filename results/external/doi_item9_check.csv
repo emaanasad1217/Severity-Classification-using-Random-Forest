@@ -1,0 +1,11 @@
+dataset,model,item9>=,n_item9,share_called_minimal
+Doi,"Faro rule (items 2-4-8, frozen)",1,1306,0.21822358346094947
+Doi,"Faro rule (items 2-4-8, frozen)",2,610,0.047540983606557376
+Doi,Partial sum k=2 (items 4-6),1,1306,0.19372128637059724
+Doi,Partial sum k=2 (items 4-6),2,610,0.029508196721311476
+Doi,Partial sum k=3 (items 2-4-7),1,1306,0.2557427258805513
+Doi,Partial sum k=3 (items 2-4-7),2,610,0.06229508196721312
+Doi,Partial sum k=6 (items 1-2-3-5-6-8),1,1306,0.21362940275650844
+Doi,Partial sum k=6 (items 1-2-3-5-6-8),2,610,0.03770491803278689
+Doi,Partial sum k=9 (items 1-2-3-4-5-6-7-8-9),1,1306,0.1998468606431853
+Doi,Partial sum k=9 (items 1-2-3-4-5-6-7-8-9),2,610,0.019672131147540985

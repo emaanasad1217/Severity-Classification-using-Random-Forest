@@ -1,0 +1,16 @@
+,pred_min,pred_mod,pred_sev,dataset,model
+true_min,0.818,0.182,0.0,Doi,"Faro rule (items 2-4-8, frozen)"
+true_mod,0.1,0.782,0.118,Doi,"Faro rule (items 2-4-8, frozen)"
+true_sev,0.0,0.304,0.696,Doi,"Faro rule (items 2-4-8, frozen)"
+true_min,0.846,0.153,0.001,Doi,Partial sum k=2 (items 4-6)
+true_mod,0.083,0.784,0.133,Doi,Partial sum k=2 (items 4-6)
+true_sev,0.0,0.16,0.84,Doi,Partial sum k=2 (items 4-6)
+true_min,0.934,0.066,0.0,Doi,Partial sum k=3 (items 2-4-7)
+true_mod,0.135,0.817,0.048,Doi,Partial sum k=3 (items 2-4-7)
+true_sev,0.0,0.238,0.762,Doi,Partial sum k=3 (items 2-4-7)
+true_min,0.952,0.048,0.0,Doi,Partial sum k=6 (items 1-2-3-5-6-8)
+true_mod,0.056,0.913,0.032,Doi,Partial sum k=6 (items 1-2-3-5-6-8)
+true_sev,0.0,0.14,0.86,Doi,Partial sum k=6 (items 1-2-3-5-6-8)
+true_min,1.0,0.0,0.0,Doi,Partial sum k=9 (items 1-2-3-4-5-6-7-8-9)
+true_mod,0.0,1.0,0.0,Doi,Partial sum k=9 (items 1-2-3-4-5-6-7-8-9)
+true_sev,0.0,0.0,1.0,Doi,Partial sum k=9 (items 1-2-3-4-5-6-7-8-9)

@@ -1,0 +1,11 @@
+dataset,model,item9>=,n_item9,share_called_minimal
+NHANES,"Faro rule (items 2-4-8, frozen)",1,292,0.2636986301369863
+NHANES,"Faro rule (items 2-4-8, frozen)",2,83,0.08433734939759036
+NHANES,Partial sum k=2 (items 4-6),1,292,0.2945205479452055
+NHANES,Partial sum k=2 (items 4-6),2,83,0.12048192771084337
+NHANES,Partial sum k=3 (items 2-4-7),1,292,0.2842465753424658
+NHANES,Partial sum k=3 (items 2-4-7),2,83,0.13253012048192772
+NHANES,Partial sum k=6 (items 1-2-3-5-6-8),1,292,0.2705479452054795
+NHANES,Partial sum k=6 (items 1-2-3-5-6-8),2,83,0.07228915662650602
+NHANES,Partial sum k=9 (items 1-2-3-4-5-6-7-8-9),1,292,0.2226027397260274
+NHANES,Partial sum k=9 (items 1-2-3-4-5-6-7-8-9),2,83,0.04819277108433735
